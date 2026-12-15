@@ -1,0 +1,1681 @@
+{
+  "scanb": {
+    "n_assay_entries_total": 9206,
+    "n_unique_patients_total": 7868,
+    "n_primary_followup_cohort": 6660,
+    "n_excluded_non_followup": 2546,
+    "median_os_fu_yr": 6.6,
+    "max_os_fu_yr": 11.21,
+    "median_rfi_fu_yr": 5.28,
+    "primary_followup_cascades": {
+      "SOUND": {
+        "final_n": 3091,
+        "final_pct": 46.41,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Invasive carcinoma (non-Tis)",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Tumor size <=20 mm (T1)",
+            "n": 4334,
+            "pct": 65.08
+          },
+          {
+            "step": "Node-negative (pN0 proxy for cN0 US-)",
+            "n": 3091,
+            "pct": 46.41
+          }
+        ]
+      },
+      "INSEMA_broad": {
+        "final_n": 4065,
+        "final_pct": 61.04,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Invasive carcinoma (non-Tis)",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Tumor size <=50 mm (T1-T2)",
+            "n": 6341,
+            "pct": 95.21
+          },
+          {
+            "step": "Node-negative (pN0 proxy for cN0)",
+            "n": 4065,
+            "pct": 61.04
+          }
+        ]
+      },
+      "INSEMA_lowrisk": {
+        "final_n": 2531,
+        "final_pct": 38.0,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Invasive carcinoma (non-Tis)",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Tumor size <=50 mm (T1-T2)",
+            "n": 6341,
+            "pct": 95.21
+          },
+          {
+            "step": "Node-negative (pN0 proxy)",
+            "n": 4065,
+            "pct": 61.04
+          },
+          {
+            "step": "ER-positive & HER2-negative",
+            "n": 3139,
+            "pct": 47.13
+          },
+          {
+            "step": "Grade 1-2",
+            "n": 2531,
+            "pct": 38.0
+          }
+        ]
+      },
+      "Z0011_SENOMAC": {
+        "final_n": 1654,
+        "final_pct": 24.83,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Invasive carcinoma (non-Tis)",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Tumor size <=50 mm (T1-T2)",
+            "n": 6341,
+            "pct": 95.21
+          },
+          {
+            "step": "Limited nodal positivity (1-3 LN+ proxy)",
+            "n": 1654,
+            "pct": 24.83
+          }
+        ]
+      },
+      "SENOMAC_T1to3": {
+        "final_n": 1705,
+        "final_pct": 25.6,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Invasive carcinoma (non-Tis)",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "T1-T3 invasive (all non-T4)",
+            "n": 6508,
+            "pct": 97.72
+          },
+          {
+            "step": "Limited nodal positivity (1-3 LN+ proxy)",
+            "n": 1705,
+            "pct": 25.6
+          }
+        ]
+      },
+      "PRIME_II_strict66": {
+        "final_n": 1610,
+        "final_pct": 24.17,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Invasive carcinoma (non-Tis)",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Age >=66 yr (strict >=65 bin: 66-70+)",
+            "n": 3087,
+            "pct": 46.35
+          },
+          {
+            "step": "Tumor size <=30 mm",
+            "n": 2597,
+            "pct": 38.99
+          },
+          {
+            "step": "Node-negative (N0)",
+            "n": 1816,
+            "pct": 27.27
+          },
+          {
+            "step": "ER-positive",
+            "n": 1610,
+            "pct": 24.17
+          }
+        ]
+      },
+      "PRIME_II_bin65": {
+        "final_n": 2083,
+        "final_pct": 31.28,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Invasive carcinoma (non-Tis)",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Age bin >=65 (61-65+ inclusive)",
+            "n": 3990,
+            "pct": 59.91
+          },
+          {
+            "step": "Tumor size <=30 mm",
+            "n": 3410,
+            "pct": 51.2
+          },
+          {
+            "step": "Node-negative (N0)",
+            "n": 2351,
+            "pct": 35.3
+          },
+          {
+            "step": "ER-positive",
+            "n": 2083,
+            "pct": 31.28
+          }
+        ]
+      },
+      "IMPORT_LOW_consensus": {
+        "final_n": 2036,
+        "final_pct": 30.57,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Invasive carcinoma (non-Tis)",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Age >=51 yr (bin >=55)",
+            "n": 5287,
+            "pct": 79.38
+          },
+          {
+            "step": "Tumor size <=30 mm",
+            "n": 4569,
+            "pct": 68.6
+          },
+          {
+            "step": "Node-negative (N0)",
+            "n": 3099,
+            "pct": 46.53
+          },
+          {
+            "step": "ER-positive & HER2-negative",
+            "n": 2464,
+            "pct": 37.0
+          },
+          {
+            "step": "Grade 1-2 (UK PBI consensus)",
+            "n": 2036,
+            "pct": 30.57
+          }
+        ]
+      },
+      "LUMINA_external_pam50": {
+        "final_n": 990,
+        "final_pct": 14.86,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Invasive carcinoma (non-Tis)",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Age >=56 yr (strict >=55 bin>=60)",
+            "n": 4668,
+            "pct": 70.09
+          },
+          {
+            "step": "Tumor size <=20 mm (T1)",
+            "n": 3011,
+            "pct": 45.21
+          },
+          {
+            "step": "Node-negative (N0)",
+            "n": 2192,
+            "pct": 32.91
+          },
+          {
+            "step": "Grade 1-2",
+            "n": 1674,
+            "pct": 25.14
+          },
+          {
+            "step": "ER+/PR+/HER2-",
+            "n": 1288,
+            "pct": 19.34
+          },
+          {
+            "step": "Luminal A (NCN PAM50)",
+            "n": 990,
+            "pct": 14.86
+          }
+        ]
+      },
+      "LUMINA_external_pam50_ki67low": {
+        "final_n": 557,
+        "final_pct": 8.36,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Invasive carcinoma (non-Tis)",
+            "n": 6660,
+            "pct": 100.0
+          },
+          {
+            "step": "Age >=56 yr (bin>=60)",
+            "n": 4668,
+            "pct": 70.09
+          },
+          {
+            "step": "Tumor size <=20 mm (T1)",
+            "n": 3011,
+            "pct": 45.21
+          },
+          {
+            "step": "Node-negative (N0)",
+            "n": 2192,
+            "pct": 32.91
+          },
+          {
+            "step": "Grade 1-2",
+            "n": 1674,
+            "pct": 25.14
+          },
+          {
+            "step": "ER+/PR+/HER2-",
+            "n": 1288,
+            "pct": 19.34
+          },
+          {
+            "step": "Luminal A (PAM50) + Low Ki67",
+            "n": 557,
+            "pct": 8.36
+          }
+        ]
+      },
+      "ANY_RCT_DEESC_BROAD": {
+        "final_n": 5775,
+        "final_pct": 86.71
+      },
+      "ANY_RCT_DEESC_STRICT": {
+        "final_n": 5223,
+        "final_pct": 78.42
+      },
+      "INELIGIBLE_ALL_BROAD": {
+        "final_n": 625,
+        "final_pct": 9.38
+      },
+      "INCOMPLETE_COVARIATES": {
+        "final_n": 260,
+        "final_pct": 3.9
+      },
+      "SENOMAC_ONLY_ADDED_TO_UNION": {
+        "final_n": 56,
+        "final_pct": 0.84
+      }
+    },
+    "sensitivity_7868_unique_tef_pct": {
+      "SOUND": 41.37,
+      "INSEMA_broad": 54.72,
+      "INSEMA_lowrisk": 34.2,
+      "Z0011_SENOMAC": 22.42,
+      "SENOMAC_T1to3": 23.16,
+      "PRIME_II_strict66": 21.87,
+      "PRIME_II_bin65": 28.23,
+      "IMPORT_LOW_consensus": 27.44,
+      "LUMINA_external_pam50": 13.22,
+      "LUMINA_external_pam50_ki67low": 7.41,
+      "ANY_RCT_DEESC_BROAD": 77.96,
+      "ANY_RCT_DEESC_STRICT": 70.53,
+      "INELIGIBLE_ALL_BROAD": 8.72,
+      "INCOMPLETE_COVARIATES": 13.32,
+      "SENOMAC_ONLY_ADDED_TO_UNION": 0.83
+    },
+    "sensitivity_9206_raw_tef_pct": {
+      "SOUND": 39.56,
+      "INSEMA_broad": 53.28,
+      "INSEMA_lowrisk": 32.61,
+      "Z0011_SENOMAC": 23.15,
+      "SENOMAC_T1to3": 23.88,
+      "PRIME_II_strict66": 20.85,
+      "PRIME_II_bin65": 27.0,
+      "IMPORT_LOW_consensus": 25.98,
+      "LUMINA_external_pam50": 12.39,
+      "LUMINA_external_pam50_ki67low": 6.83,
+      "ANY_RCT_DEESC_BROAD": 77.28,
+      "ANY_RCT_DEESC_STRICT": 69.39,
+      "INELIGIBLE_ALL_BROAD": 9.31,
+      "INCOMPLETE_COVARIATES": 13.42,
+      "SENOMAC_ONLY_ADDED_TO_UNION": 0.85
+    },
+    "subpopulation_tef": {
+      "n_n0": 4194,
+      "n_lnp": 2310,
+      "n_erp_n0": 3584,
+      "SOUND_among_N0_pct": 73.7,
+      "Z0011_among_LNpos_pct": 71.6,
+      "SENOMAC_among_LNpos_pct": 73.81,
+      "PRIME_II_strict66_among_ERpN0_pct": 44.92,
+      "IMPORT_LOW_among_ERpN0_pct": 56.81,
+      "LUMINA_pam50_among_ERpN0_pct": 27.62
+    },
+    "strata_observed_outcomes": {
+      "ALL_FOLLOWUP": {
+        "n": 6660,
+        "pct_of_6660": 100.0,
+        "os_5yr_pct": 90.02,
+        "os_5yr_ci": [
+          89.26,
+          90.73
+        ],
+        "os_8yr_pct": 82.65,
+        "os_8yr_ci": [
+          81.55,
+          83.69
+        ],
+        "rfi_5yr_pct": 91.52,
+        "rfi_5yr_ci": [
+          90.67,
+          92.3
+        ],
+        "rfi_8yr_pct": 86.66,
+        "rfi_8yr_ci": [
+          85.37,
+          87.84
+        ],
+        "drfi_5yr_pct": 93.27,
+        "bcfi_5yr_pct": 92.79,
+        "rfi_rate_0_5_pct_yr": {
+          "at_risk": 5033,
+          "events": 384,
+          "py": 21762.3,
+          "rate_pct_yr": 1.765,
+          "ci_lo": 1.592,
+          "ci_hi": 1.95
+        },
+        "rfi_rate_5_10_pct_yr": {
+          "at_risk": 3587,
+          "events": 113,
+          "py": 6669.6,
+          "rate_pct_yr": 1.694,
+          "ci_lo": 1.396,
+          "ci_hi": 2.037
+        },
+        "os_death_rate_0_5_pct_yr": {
+          "at_risk": 6657,
+          "events": 641,
+          "py": 31063.7,
+          "rate_pct_yr": 2.064,
+          "ci_lo": 1.907,
+          "ci_hi": 2.23
+        },
+        "os_death_rate_5_10_pct_yr": {
+          "at_risk": 4836,
+          "events": 369,
+          "py": 13161.9,
+          "rate_pct_yr": 2.804,
+          "ci_lo": 2.525,
+          "ci_hi": 3.105
+        }
+      },
+      "SOUND": {
+        "n": 3091,
+        "pct_of_6660": 46.41,
+        "os_5yr_pct": 93.95,
+        "os_5yr_ci": [
+          93.02,
+          94.75
+        ],
+        "os_8yr_pct": 88.08,
+        "os_8yr_ci": [
+          86.65,
+          89.36
+        ],
+        "rfi_5yr_pct": 95.62,
+        "rfi_5yr_ci": [
+          94.65,
+          96.43
+        ],
+        "rfi_8yr_pct": 91.49,
+        "rfi_8yr_ci": [
+          89.79,
+          92.93
+        ],
+        "drfi_5yr_pct": 97.41,
+        "bcfi_5yr_pct": 96.31,
+        "rfi_rate_0_5_pct_yr": {
+          "at_risk": 2314,
+          "events": 90,
+          "py": 10321.0,
+          "rate_pct_yr": 0.872,
+          "ci_lo": 0.701,
+          "ci_hi": 1.072
+        },
+        "rfi_rate_5_10_pct_yr": {
+          "at_risk": 1739,
+          "events": 47,
+          "py": 3190.6,
+          "rate_pct_yr": 1.473,
+          "ci_lo": 1.082,
+          "ci_hi": 1.959
+        },
+        "os_death_rate_0_5_pct_yr": {
+          "at_risk": 3089,
+          "events": 178,
+          "py": 14666.6,
+          "rate_pct_yr": 1.214,
+          "ci_lo": 1.042,
+          "ci_hi": 1.406
+        },
+        "os_death_rate_5_10_pct_yr": {
+          "at_risk": 2324,
+          "events": 148,
+          "py": 6327.4,
+          "rate_pct_yr": 2.339,
+          "ci_lo": 1.977,
+          "ci_hi": 2.748
+        }
+      },
+      "INSEMA_lowrisk": {
+        "n": 2531,
+        "pct_of_6660": 38.0,
+        "os_5yr_pct": 93.88,
+        "os_5yr_ci": [
+          92.85,
+          94.77
+        ],
+        "os_8yr_pct": 86.21,
+        "os_8yr_ci": [
+          84.49,
+          87.76
+        ],
+        "rfi_5yr_pct": 96.48,
+        "rfi_5yr_ci": [
+          95.48,
+          97.26
+        ],
+        "rfi_8yr_pct": 91.53,
+        "rfi_8yr_ci": [
+          89.53,
+          93.15
+        ],
+        "drfi_5yr_pct": 98.01,
+        "bcfi_5yr_pct": 96.89,
+        "rfi_rate_0_5_pct_yr": {
+          "at_risk": 1869,
+          "events": 59,
+          "py": 8449.9,
+          "rate_pct_yr": 0.698,
+          "ci_lo": 0.532,
+          "ci_hi": 0.901
+        },
+        "rfi_rate_5_10_pct_yr": {
+          "at_risk": 1422,
+          "events": 43,
+          "py": 2629.4,
+          "rate_pct_yr": 1.635,
+          "ci_lo": 1.184,
+          "ci_hi": 2.203
+        },
+        "os_death_rate_0_5_pct_yr": {
+          "at_risk": 2529,
+          "events": 149,
+          "py": 11992.3,
+          "rate_pct_yr": 1.242,
+          "ci_lo": 1.051,
+          "ci_hi": 1.459
+        },
+        "os_death_rate_5_10_pct_yr": {
+          "at_risk": 1892,
+          "events": 150,
+          "py": 5075.8,
+          "rate_pct_yr": 2.955,
+          "ci_lo": 2.501,
+          "ci_hi": 3.468
+        }
+      },
+      "Z0011_SENOMAC": {
+        "n": 1654,
+        "pct_of_6660": 24.83,
+        "os_5yr_pct": 91.42,
+        "os_5yr_ci": [
+          89.93,
+          92.69
+        ],
+        "os_8yr_pct": 84.14,
+        "os_8yr_ci": [
+          81.91,
+          86.11
+        ],
+        "rfi_5yr_pct": 92.2,
+        "rfi_5yr_ci": [
+          90.48,
+          93.62
+        ],
+        "rfi_8yr_pct": 87.21,
+        "rfi_8yr_ci": [
+          84.56,
+          89.43
+        ],
+        "drfi_5yr_pct": 93.39,
+        "bcfi_5yr_pct": 93.62,
+        "rfi_rate_0_5_pct_yr": {
+          "at_risk": 1254,
+          "events": 89,
+          "py": 5499.3,
+          "rate_pct_yr": 1.618,
+          "ci_lo": 1.3,
+          "ci_hi": 1.992
+        },
+        "rfi_rate_5_10_pct_yr": {
+          "at_risk": 927,
+          "events": 28,
+          "py": 1689.2,
+          "rate_pct_yr": 1.658,
+          "ci_lo": 1.101,
+          "ci_hi": 2.396
+        },
+        "os_death_rate_0_5_pct_yr": {
+          "at_risk": 1654,
+          "events": 138,
+          "py": 7750.3,
+          "rate_pct_yr": 1.781,
+          "ci_lo": 1.496,
+          "ci_hi": 2.104
+        },
+        "os_death_rate_5_10_pct_yr": {
+          "at_risk": 1239,
+          "events": 82,
+          "py": 3351.2,
+          "rate_pct_yr": 2.447,
+          "ci_lo": 1.946,
+          "ci_hi": 3.037
+        }
+      },
+      "PRIME_II_strict66": {
+        "n": 1610,
+        "pct_of_6660": 24.17,
+        "os_5yr_pct": 89.8,
+        "os_5yr_ci": [
+          88.17,
+          91.22
+        ],
+        "os_8yr_pct": 79.15,
+        "os_8yr_ci": [
+          76.6,
+          81.47
+        ],
+        "rfi_5yr_pct": 95.83,
+        "rfi_5yr_ci": [
+          94.39,
+          96.9
+        ],
+        "rfi_8yr_pct": 92.84,
+        "rfi_8yr_ci": [
+          90.44,
+          94.65
+        ],
+        "drfi_5yr_pct": 97.31,
+        "bcfi_5yr_pct": 95.81,
+        "rfi_rate_0_5_pct_yr": {
+          "at_risk": 1154,
+          "events": 42,
+          "py": 5073.4,
+          "rate_pct_yr": 0.828,
+          "ci_lo": 0.597,
+          "ci_hi": 1.119
+        },
+        "rfi_rate_5_10_pct_yr": {
+          "at_risk": 835,
+          "events": 15,
+          "py": 1490.1,
+          "rate_pct_yr": 1.007,
+          "ci_lo": 0.563,
+          "ci_hi": 1.66
+        },
+        "os_death_rate_0_5_pct_yr": {
+          "at_risk": 1609,
+          "events": 157,
+          "py": 7498.4,
+          "rate_pct_yr": 2.094,
+          "ci_lo": 1.779,
+          "ci_hi": 2.448
+        },
+        "os_death_rate_5_10_pct_yr": {
+          "at_risk": 1132,
+          "events": 128,
+          "py": 2913.4,
+          "rate_pct_yr": 4.394,
+          "ci_lo": 3.665,
+          "ci_hi": 5.224
+        }
+      },
+      "IMPORT_LOW_consensus": {
+        "n": 2036,
+        "pct_of_6660": 30.57,
+        "os_5yr_pct": 93.12,
+        "os_5yr_ci": [
+          91.9,
+          94.16
+        ],
+        "os_8yr_pct": 85.09,
+        "os_8yr_ci": [
+          83.12,
+          86.86
+        ],
+        "rfi_5yr_pct": 96.8,
+        "rfi_5yr_ci": [
+          95.7,
+          97.63
+        ],
+        "rfi_8yr_pct": 93.12,
+        "rfi_8yr_ci": [
+          91.05,
+          94.73
+        ],
+        "drfi_5yr_pct": 98.08,
+        "bcfi_5yr_pct": 97.04,
+        "rfi_rate_0_5_pct_yr": {
+          "at_risk": 1483,
+          "events": 42,
+          "py": 6710.1,
+          "rate_pct_yr": 0.626,
+          "ci_lo": 0.451,
+          "ci_hi": 0.846
+        },
+        "rfi_rate_5_10_pct_yr": {
+          "at_risk": 1118,
+          "events": 25,
+          "py": 2075.0,
+          "rate_pct_yr": 1.205,
+          "ci_lo": 0.78,
+          "ci_hi": 1.779
+        },
+        "os_death_rate_0_5_pct_yr": {
+          "at_risk": 2034,
+          "events": 135,
+          "py": 9605.7,
+          "rate_pct_yr": 1.405,
+          "ci_lo": 1.178,
+          "ci_hi": 1.663
+        },
+        "os_death_rate_5_10_pct_yr": {
+          "at_risk": 1500,
+          "events": 130,
+          "py": 4019.0,
+          "rate_pct_yr": 3.235,
+          "ci_lo": 2.703,
+          "ci_hi": 3.841
+        }
+      },
+      "LUMINA_external_pam50": {
+        "n": 990,
+        "pct_of_6660": 14.86,
+        "os_5yr_pct": 92.69,
+        "os_5yr_ci": [
+          90.85,
+          94.18
+        ],
+        "os_8yr_pct": 84.33,
+        "os_8yr_ci": [
+          81.43,
+          86.81
+        ],
+        "rfi_5yr_pct": 97.42,
+        "rfi_5yr_ci": [
+          95.89,
+          98.39
+        ],
+        "rfi_8yr_pct": 94.25,
+        "rfi_8yr_ci": [
+          91.18,
+          96.27
+        ],
+        "drfi_5yr_pct": 98.76,
+        "bcfi_5yr_pct": 97.48,
+        "rfi_rate_0_5_pct_yr": {
+          "at_risk": 741,
+          "events": 17,
+          "py": 3341.7,
+          "rate_pct_yr": 0.509,
+          "ci_lo": 0.296,
+          "ci_hi": 0.815
+        },
+        "rfi_rate_5_10_pct_yr": {
+          "at_risk": 550,
+          "events": 9,
+          "py": 1021.7,
+          "rate_pct_yr": 0.881,
+          "ci_lo": 0.403,
+          "ci_hi": 1.672
+        },
+        "os_death_rate_0_5_pct_yr": {
+          "at_risk": 989,
+          "events": 70,
+          "py": 4667.2,
+          "rate_pct_yr": 1.5,
+          "ci_lo": 1.169,
+          "ci_hi": 1.895
+        },
+        "os_death_rate_5_10_pct_yr": {
+          "at_risk": 742,
+          "events": 69,
+          "py": 2031.4,
+          "rate_pct_yr": 3.397,
+          "ci_lo": 2.643,
+          "ci_hi": 4.299
+        }
+      },
+      "INELIGIBLE_ALL_BROAD": {
+        "n": 625,
+        "pct_of_6660": 9.38,
+        "os_5yr_pct": 75.12,
+        "os_5yr_ci": [
+          71.48,
+          78.37
+        ],
+        "os_8yr_pct": 63.71,
+        "os_8yr_ci": [
+          59.22,
+          67.85
+        ],
+        "rfi_5yr_pct": 75.47,
+        "rfi_5yr_ci": [
+          71.21,
+          79.2
+        ],
+        "rfi_8yr_pct": 68.0,
+        "rfi_8yr_ci": [
+          62.63,
+          72.77
+        ],
+        "drfi_5yr_pct": 77.14,
+        "bcfi_5yr_pct": 79.46,
+        "rfi_rate_0_5_pct_yr": {
+          "at_risk": 496,
+          "events": 111,
+          "py": 1928.0,
+          "rate_pct_yr": 5.757,
+          "ci_lo": 4.736,
+          "ci_hi": 6.933
+        },
+        "rfi_rate_5_10_pct_yr": {
+          "at_risk": 292,
+          "events": 17,
+          "py": 583.2,
+          "rate_pct_yr": 2.915,
+          "ci_lo": 1.698,
+          "ci_hi": 4.667
+        },
+        "os_death_rate_0_5_pct_yr": {
+          "at_risk": 625,
+          "events": 152,
+          "py": 2722.7,
+          "rate_pct_yr": 5.583,
+          "ci_lo": 4.73,
+          "ci_hi": 6.544
+        },
+        "os_death_rate_5_10_pct_yr": {
+          "at_risk": 391,
+          "events": 60,
+          "py": 1080.1,
+          "rate_pct_yr": 5.555,
+          "ci_lo": 4.239,
+          "ci_hi": 7.15
+        }
+      }
+    }
+  },
+  "metabric": {
+    "n_total": 2509,
+    "n_with_documented_surgery": 1955,
+    "n_bcs": 785,
+    "n_mastectomy": 1170,
+    "bcs_pct_of_documented": 40.15,
+    "n_complete_vital_status": 1980,
+    "n_living": 837,
+    "n_bcsm_deaths": 646,
+    "n_nbcm_competing_deaths": 497,
+    "median_os_fu_yr": 9.7,
+    "max_os_fu_yr": 29.6,
+    "cascades_all_documented_surgery_1955_clinicopath": {
+      "SOUND": {
+        "final_n": 527,
+        "final_pct": 26.96,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Tumor size <=20 mm (T1)",
+            "n": 845,
+            "pct": 43.22
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 527,
+            "pct": 26.96
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "INSEMA": {
+        "final_n": 950,
+        "final_pct": 48.59,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Tumor size <=50 mm (T1-T2)",
+            "n": 1839,
+            "pct": 94.07
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 952,
+            "pct": 48.7
+          }
+        ],
+        "stage_iv_removed": 2
+      },
+      "Z0011_exact1to2": {
+        "final_n": 460,
+        "final_pct": 23.53,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Tumor size <=50 mm (T1-T2)",
+            "n": 1839,
+            "pct": 94.07
+          },
+          {
+            "step": "Exact 1-2 positive nodes",
+            "n": 461,
+            "pct": 23.58
+          }
+        ],
+        "stage_iv_removed": 1
+      },
+      "SENOMAC_exact1to2": {
+        "final_n": 486,
+        "final_pct": 24.86,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Exact 1-2 positive nodes (BCS or Mastectomy)",
+            "n": 487,
+            "pct": 24.91
+          }
+        ],
+        "stage_iv_removed": 1
+      },
+      "PRIME_II": {
+        "final_n": 280,
+        "final_pct": 14.32,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Age >=65 yr",
+            "n": 813,
+            "pct": 41.59
+          },
+          {
+            "step": "Tumor size <=30 mm",
+            "n": 590,
+            "pct": 30.18
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 328,
+            "pct": 16.78
+          },
+          {
+            "step": "ER-positive",
+            "n": 281,
+            "pct": 14.37
+          }
+        ],
+        "stage_iv_removed": 1
+      },
+      "CALGB_9343": {
+        "final_n": 85,
+        "final_pct": 4.35,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Age >=70 yr",
+            "n": 530,
+            "pct": 27.11
+          },
+          {
+            "step": "Tumor size <=20 mm (T1)",
+            "n": 171,
+            "pct": 8.75
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 96,
+            "pct": 4.91
+          },
+          {
+            "step": "ER-positive",
+            "n": 85,
+            "pct": 4.35
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "IMPORT_LOW_consensus": {
+        "final_n": 330,
+        "final_pct": 16.88,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Age >=50 yr",
+            "n": 1539,
+            "pct": 78.72
+          },
+          {
+            "step": "Tumor size <=30 mm",
+            "n": 1182,
+            "pct": 60.46
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 665,
+            "pct": 34.02
+          },
+          {
+            "step": "ER+/HER2-",
+            "n": 514,
+            "pct": 26.29
+          },
+          {
+            "step": "Grade 1-2",
+            "n": 331,
+            "pct": 16.93
+          }
+        ],
+        "stage_iv_removed": 1
+      },
+      "LUMINA_external": {
+        "final_n": 87,
+        "final_pct": 4.45,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Age >=55 yr",
+            "n": 1328,
+            "pct": 67.93
+          },
+          {
+            "step": "Tumor size <=20 mm (T1)",
+            "n": 552,
+            "pct": 28.24
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 342,
+            "pct": 17.49
+          },
+          {
+            "step": "Grade 1-2",
+            "n": 205,
+            "pct": 10.49
+          },
+          {
+            "step": "ER+/PR+/HER2-",
+            "n": 139,
+            "pct": 7.11
+          },
+          {
+            "step": "Luminal A (PAM50)",
+            "n": 87,
+            "pct": 4.45
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "ANY_RCT_DEESC": {
+        "final_n": 1436,
+        "final_pct": 73.45
+      },
+      "INELIGIBLE_ALL": {
+        "final_n": 434,
+        "final_pct": 22.2
+      },
+      "INCOMPLETE_COVARIATES": {
+        "final_n": 85,
+        "final_pct": 4.35
+      },
+      "SENOMAC_ONLY_ADDED_TO_UNION": {
+        "final_n": 26,
+        "final_pct": 1.33
+      },
+      "STAGE_IV_EXCLUDED": {
+        "final_n": 9,
+        "final_pct": 0.46
+      }
+    },
+    "cascades_all_documented_surgery_1955_bcs_required": {
+      "SOUND": {
+        "final_n": 311,
+        "final_pct": 15.91,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Breast-conserving surgery",
+            "n": 785,
+            "pct": 40.15
+          },
+          {
+            "step": "Tumor size <=20 mm (T1)",
+            "n": 451,
+            "pct": 23.07
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 311,
+            "pct": 15.91
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "INSEMA": {
+        "final_n": 464,
+        "final_pct": 23.73,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Breast-conserving surgery",
+            "n": 785,
+            "pct": 40.15
+          },
+          {
+            "step": "Tumor size <=50 mm (T1-T2)",
+            "n": 770,
+            "pct": 39.39
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 464,
+            "pct": 23.73
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "Z0011_exact1to2": {
+        "final_n": 182,
+        "final_pct": 9.31,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Breast-conserving surgery",
+            "n": 785,
+            "pct": 40.15
+          },
+          {
+            "step": "Tumor size <=50 mm (T1-T2)",
+            "n": 770,
+            "pct": 39.39
+          },
+          {
+            "step": "Exact 1-2 positive nodes",
+            "n": 182,
+            "pct": 9.31
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "SENOMAC_exact1to2": {
+        "final_n": 486,
+        "final_pct": 24.86,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Exact 1-2 positive nodes (BCS or Mastectomy)",
+            "n": 487,
+            "pct": 24.91
+          }
+        ],
+        "stage_iv_removed": 1
+      },
+      "PRIME_II": {
+        "final_n": 121,
+        "final_pct": 6.19,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Breast-conserving surgery",
+            "n": 785,
+            "pct": 40.15
+          },
+          {
+            "step": "Age >=65 yr",
+            "n": 262,
+            "pct": 13.4
+          },
+          {
+            "step": "Tumor size <=30 mm",
+            "n": 228,
+            "pct": 11.66
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 146,
+            "pct": 7.47
+          },
+          {
+            "step": "ER-positive",
+            "n": 121,
+            "pct": 6.19
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "CALGB_9343": {
+        "final_n": 43,
+        "final_pct": 2.2,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Breast-conserving surgery",
+            "n": 785,
+            "pct": 40.15
+          },
+          {
+            "step": "Age >=70 yr",
+            "n": 156,
+            "pct": 7.98
+          },
+          {
+            "step": "Tumor size <=20 mm (T1)",
+            "n": 73,
+            "pct": 3.73
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 49,
+            "pct": 2.51
+          },
+          {
+            "step": "ER-positive",
+            "n": 43,
+            "pct": 2.2
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "IMPORT_LOW_consensus": {
+        "final_n": 165,
+        "final_pct": 8.44,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Breast-conserving surgery",
+            "n": 785,
+            "pct": 40.15
+          },
+          {
+            "step": "Age >=50 yr",
+            "n": 600,
+            "pct": 30.69
+          },
+          {
+            "step": "Tumor size <=30 mm",
+            "n": 542,
+            "pct": 27.72
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 340,
+            "pct": 17.39
+          },
+          {
+            "step": "ER+/HER2-",
+            "n": 257,
+            "pct": 13.15
+          },
+          {
+            "step": "Grade 1-2",
+            "n": 165,
+            "pct": 8.44
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "LUMINA_external": {
+        "final_n": 48,
+        "final_pct": 2.46,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 1955,
+            "pct": 100.0
+          },
+          {
+            "step": "Breast-conserving surgery",
+            "n": 785,
+            "pct": 40.15
+          },
+          {
+            "step": "Age >=55 yr",
+            "n": 505,
+            "pct": 25.83
+          },
+          {
+            "step": "Tumor size <=20 mm (T1)",
+            "n": 284,
+            "pct": 14.53
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 192,
+            "pct": 9.82
+          },
+          {
+            "step": "Grade 1-2",
+            "n": 111,
+            "pct": 5.68
+          },
+          {
+            "step": "ER+/PR+/HER2-",
+            "n": 78,
+            "pct": 3.99
+          },
+          {
+            "step": "Luminal A (PAM50)",
+            "n": 48,
+            "pct": 2.46
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "ANY_RCT_DEESC": {
+        "final_n": 950,
+        "final_pct": 48.59
+      },
+      "INELIGIBLE_ALL": {
+        "final_n": 920,
+        "final_pct": 47.06
+      },
+      "INCOMPLETE_COVARIATES": {
+        "final_n": 85,
+        "final_pct": 4.35
+      },
+      "SENOMAC_ONLY_ADDED_TO_UNION": {
+        "final_n": 304,
+        "final_pct": 15.55
+      },
+      "STAGE_IV_EXCLUDED": {
+        "final_n": 9,
+        "final_pct": 0.46
+      }
+    },
+    "cascades_bcs_only_785": {
+      "SOUND": {
+        "final_n": 311,
+        "final_pct": 39.62,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 785,
+            "pct": 100.0
+          },
+          {
+            "step": "Tumor size <=20 mm (T1)",
+            "n": 451,
+            "pct": 57.45
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 311,
+            "pct": 39.62
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "INSEMA": {
+        "final_n": 464,
+        "final_pct": 59.11,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 785,
+            "pct": 100.0
+          },
+          {
+            "step": "Tumor size <=50 mm (T1-T2)",
+            "n": 770,
+            "pct": 98.09
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 464,
+            "pct": 59.11
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "Z0011_exact1to2": {
+        "final_n": 182,
+        "final_pct": 23.18,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 785,
+            "pct": 100.0
+          },
+          {
+            "step": "Tumor size <=50 mm (T1-T2)",
+            "n": 770,
+            "pct": 98.09
+          },
+          {
+            "step": "Exact 1-2 positive nodes",
+            "n": 182,
+            "pct": 23.18
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "SENOMAC_exact1to2": {
+        "final_n": 186,
+        "final_pct": 23.69,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 785,
+            "pct": 100.0
+          },
+          {
+            "step": "Exact 1-2 positive nodes (BCS or Mastectomy)",
+            "n": 186,
+            "pct": 23.69
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "PRIME_II": {
+        "final_n": 121,
+        "final_pct": 15.41,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 785,
+            "pct": 100.0
+          },
+          {
+            "step": "Age >=65 yr",
+            "n": 262,
+            "pct": 33.38
+          },
+          {
+            "step": "Tumor size <=30 mm",
+            "n": 228,
+            "pct": 29.04
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 146,
+            "pct": 18.6
+          },
+          {
+            "step": "ER-positive",
+            "n": 121,
+            "pct": 15.41
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "CALGB_9343": {
+        "final_n": 43,
+        "final_pct": 5.48,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 785,
+            "pct": 100.0
+          },
+          {
+            "step": "Age >=70 yr",
+            "n": 156,
+            "pct": 19.87
+          },
+          {
+            "step": "Tumor size <=20 mm (T1)",
+            "n": 73,
+            "pct": 9.3
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 49,
+            "pct": 6.24
+          },
+          {
+            "step": "ER-positive",
+            "n": 43,
+            "pct": 5.48
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "IMPORT_LOW_consensus": {
+        "final_n": 165,
+        "final_pct": 21.02,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 785,
+            "pct": 100.0
+          },
+          {
+            "step": "Age >=50 yr",
+            "n": 600,
+            "pct": 76.43
+          },
+          {
+            "step": "Tumor size <=30 mm",
+            "n": 542,
+            "pct": 69.04
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 340,
+            "pct": 43.31
+          },
+          {
+            "step": "ER+/HER2-",
+            "n": 257,
+            "pct": 32.74
+          },
+          {
+            "step": "Grade 1-2",
+            "n": 165,
+            "pct": 21.02
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "LUMINA_external": {
+        "final_n": 48,
+        "final_pct": 6.11,
+        "steps": [
+          {
+            "step": "Initial cohort",
+            "n": 785,
+            "pct": 100.0
+          },
+          {
+            "step": "Age >=55 yr",
+            "n": 505,
+            "pct": 64.33
+          },
+          {
+            "step": "Tumor size <=20 mm (T1)",
+            "n": 284,
+            "pct": 36.18
+          },
+          {
+            "step": "Node-negative (0 LN+)",
+            "n": 192,
+            "pct": 24.46
+          },
+          {
+            "step": "Grade 1-2",
+            "n": 111,
+            "pct": 14.14
+          },
+          {
+            "step": "ER+/PR+/HER2-",
+            "n": 78,
+            "pct": 9.94
+          },
+          {
+            "step": "Luminal A (PAM50)",
+            "n": 48,
+            "pct": 6.11
+          }
+        ],
+        "stage_iv_removed": 0
+      },
+      "ANY_RCT_DEESC": {
+        "final_n": 650,
+        "final_pct": 82.8
+      },
+      "INELIGIBLE_ALL": {
+        "final_n": 102,
+        "final_pct": 12.99
+      },
+      "INCOMPLETE_COVARIATES": {
+        "final_n": 33,
+        "final_pct": 4.2
+      },
+      "SENOMAC_ONLY_ADDED_TO_UNION": {
+        "final_n": 4,
+        "final_pct": 0.51
+      },
+      "STAGE_IV_EXCLUDED": {
+        "final_n": 1,
+        "final_pct": 0.13
+      }
+    }
+  }
+}
