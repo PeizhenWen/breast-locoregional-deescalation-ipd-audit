@@ -549,6 +549,30 @@ def build_supplementary_figures(m4: dict, m5: dict, vr: dict):
     plt.close(fig)
 
 
+def frame_pdf_on_a4_portrait(pdf_path: Path, left_pt: float = 58.0, right_pt: float = 34.0, top_pt: float = 76.0, bottom_pt: float = 78.0):
+    """Place a tight vector figure PDF cleanly onto A4 Portrait (595.28 x 841.89 pt)
+    so ScholarOne running headers, footers, and margin line numbers never overlap."""
+    from pypdf import PdfReader, PdfWriter, PageObject, Transformation
+    A4_W, A4_H = 595.28, 841.89
+    reader = PdfReader(str(pdf_path))
+    src = reader.pages[0]
+    sw, sh = float(src.mediabox.width), float(src.mediabox.height)
+    avail_w = A4_W - left_pt - right_pt
+    avail_h = A4_H - top_pt - bottom_pt
+    scale = min(avail_w / sw, avail_h / sh)
+    nw, nh = sw * scale, sh * scale
+    tx = left_pt + (avail_w - nw) / 2.0
+    ty = bottom_pt + (avail_h - nh) / 2.0
+    dst = PageObject.create_blank_page(width=A4_W, height=A4_H)
+    dst.merge_transformed_page(src, Transformation().scale(scale, scale).translate(tx, ty))
+    writer = PdfWriter()
+    writer.add_page(dst)
+    tmp = pdf_path.with_suffix(".a4tmp.pdf")
+    with open(tmp, "wb") as f:
+        writer.write(f)
+    tmp.replace(pdf_path)
+
+
 def main():
     m13 = json.loads((RES_DIR / "v32_module1to3_rcts_meta_ni.json").read_text())
     m4 = json.loads((RES_DIR / "module4_realworld_tef.json").read_text())
@@ -560,8 +584,13 @@ def main():
     build_figure_1(m13, trials_df)
     build_figure_2(m13, ni_df)
     build_figure_3(m4, vr)
+    for fn in ("Figure_1.pdf", "Figure_2.pdf", "Figure_3.pdf"):
+        try:
+            frame_pdf_on_a4_portrait(FIG_DIR / fn)
+        except ImportError:
+            pass
     build_supplementary_figures(m4, m5, vr)
-    print("All v3.2.1 polished figures generated.")
+    print("All v3.2.2 A4-portrait vector figures generated.")
 
 
 if __name__ == "__main__":
