@@ -1,0 +1,2026 @@
+{
+  "version": "v3.2.1_Arbitrated_BJS_3000w",
+  "corpus_summary": {
+    "total_pure_rcts": 23,
+    "total_registry_n": 49459,
+    "total_published_randomized_n": 49674,
+    "ctgov_16_randomized_n": 38470,
+    "uk_isrctn_3_rcts_n": 7440,
+    "published_4_track2_rcts_n": 3549,
+    "total_pub_primary_analyzed_n": 39869,
+    "non_randomized_in_pool": 0,
+    "lumina_quarantined_n": 500,
+    "native_5yr_observed_rcts_count": 16,
+    "native_8yr_observed_rcts_count": 3,
+    "native_10yr_observed_rcts_count": 11,
+    "published_10yr_ard_ci_rcts_count": 3,
+    "paired_monotonic_5_to_10yr_delta_late_count": 9,
+    "formal_oncologic_ni_equiv_rcts_count": 13,
+    "scanb_rfi_patients_exported": 5033,
+    "integrity_assertions": {
+      "zero_eff_frac_multipliers": true,
+      "zero_single_exponential_cif_inverted_rmst": true,
+      "zero_5yr_margin_declared_10yr_formal_ni_failure": true,
+      "published_os_hr_filter_applied": true,
+      "import_low_exact_published_ards_used": true
+    }
+  },
+  "track_meta_analyses": {
+    "Track 1: Axillary/Post-NST Omission": {
+      "n_rcts": 8,
+      "reg_n_total": 23427,
+      "randomized_n_total": 23614,
+      "pub_itt_n_total": 17592,
+      "mature_10yr_rcts": 4,
+      "observed_5yr_ard_summary": {
+        "k": 6,
+        "trials": [
+          "ACOSOG Z0011",
+          "AMAROS",
+          "IBCSG 23-01",
+          "SOUND",
+          "INSEMA",
+          "NSABP B-51/RTOG 1304"
+        ],
+        "values_pp": [
+          -0.7,
+          0.76,
+          0.41,
+          -0.11,
+          0.7,
+          0.62
+        ],
+        "median_pp": 0.52,
+        "range_pp": [
+          -0.7,
+          0.76
+        ],
+        "n_weighted_mean_pp": 0.46
+      },
+      "verified_ci_5yr_ard_reml": {},
+      "observed_8yr_ard_summary": {
+        "k": 1,
+        "trials": [
+          "NSABP B-32"
+        ],
+        "values_pp": [
+          0.29
+        ]
+      },
+      "observed_10yr_ard_summary": {
+        "k": 2,
+        "trials": [
+          "ACOSOG Z0011",
+          "AMAROS"
+        ],
+        "values_pp": [
+          -0.9,
+          0.89
+        ],
+        "median_pp": -0.01,
+        "range_pp": [
+          -0.9,
+          0.89
+        ],
+        "n_weighted_mean_pp": 0.2
+      },
+      "verified_ci_10yr_ard_reml": {},
+      "supplementary_10yr_ard_censoring_envelope": {
+        "uncensored_binomial_1.00": {
+          "reml_est_pp": 0.57,
+          "reml_ci_pp": [
+            -0.78,
+            1.92
+          ],
+          "hksj_ci_pp": [
+            -8.19,
+            9.32
+          ]
+        },
+        "conservative_censoring_0.50": {
+          "reml_est_pp": 0.64,
+          "reml_ci_pp": [
+            -0.96,
+            2.24
+          ],
+          "hksj_ci_pp": [
+            -9.73,
+            11.02
+          ]
+        }
+      },
+      "lrr_hr_published_reml": {
+        "k": 2,
+        "hr": 1.729,
+        "reml_ci_lo": 0.873,
+        "reml_ci_hi": 3.424,
+        "reml_p": 0.11645391382265204,
+        "hksj_ci_lo": 0.021,
+        "hksj_ci_hi": 145.178,
+        "hksj_p": 0.3610839757552769,
+        "I2_reml": 0.0,
+        "tau2_reml": 0.0,
+        "Q": 0.001,
+        "Q_p": 0.9735939801518878,
+        "dl_hr": 1.729,
+        "log_reml_est": 0.5473907328552522,
+        "log_reml_se": 0.3486935562776645,
+        "log_hksj_se": 0.3486935562776645
+      },
+      "lrr_hr_published_trials": [
+        "AMAROS",
+        "NSABP B-51/RTOG 1304"
+      ],
+      "lrr_hr_all_stored_sensitivity": {
+        "k": 7,
+        "hr": 1.418,
+        "reml_ci_lo": 0.974,
+        "reml_ci_hi": 2.064,
+        "reml_p": 0.06849291821846795,
+        "hksj_ci_lo": 0.887,
+        "hksj_ci_hi": 2.266,
+        "hksj_p": 0.11833306361386618,
+        "I2_reml": 30.3,
+        "tau2_reml": 0.077304,
+        "Q": 8.178,
+        "Q_p": 0.2253717657754137,
+        "dl_hr": 1.414,
+        "log_reml_est": 0.3491629054444991,
+        "log_reml_se": 0.1916634520086913,
+        "log_hksj_se": 0.1916634520086913
+      },
+      "lrr_hr_published_10yr_only_sensitivity": {
+        "k": 1,
+        "hr": 1.71,
+        "reml_ci_lo": 0.668,
+        "reml_ci_hi": 4.377,
+        "reml_p": 0.2632510035098933,
+        "hksj_ci_lo": 0.668,
+        "hksj_ci_hi": 4.377,
+        "hksj_p": 0.2632510035098933,
+        "I2_reml": 0.0,
+        "tau2_reml": 0.0,
+        "Q": 0.0,
+        "Q_p": 1.0,
+        "dl_hr": 1.71,
+        "log_reml_est": 0.5364933705145685,
+        "log_reml_se": 0.47955136127803405,
+        "log_hksj_se": 0.47955136127803405,
+        "trials": [
+          "AMAROS"
+        ]
+      },
+      "os_hr_reml": {
+        "k": 5,
+        "hr": 1.001,
+        "reml_ci_lo": 0.837,
+        "reml_ci_hi": 1.198,
+        "reml_p": 0.9891339949302286,
+        "hksj_ci_lo": 0.777,
+        "hksj_ci_hi": 1.29,
+        "hksj_p": 0.9897861905988599,
+        "I2_reml": 41.8,
+        "tau2_reml": 0.017136,
+        "Q": 6.658,
+        "Q_p": 0.155103568709376,
+        "dl_hr": 1.003,
+        "log_reml_est": 0.0012441816559597186,
+        "log_reml_se": 0.09135672597901244,
+        "log_hksj_se": 0.09135672597901244
+      },
+      "os_hr_trials": [
+        "ACOSOG Z0011",
+        "AMAROS",
+        "IBCSG 23-01",
+        "NSABP B-32",
+        "NSABP B-51/RTOG 1304"
+      ],
+      "os_hr_all_stored_sensitivity": {
+        "k": 6,
+        "hr": 0.994,
+        "reml_ci_lo": 0.84,
+        "reml_ci_hi": 1.177,
+        "reml_p": 0.9485723150119424,
+        "hksj_ci_lo": 0.797,
+        "hksj_ci_hi": 1.241,
+        "hksj_p": 0.9510716389866627,
+        "I2_reml": 35.1,
+        "tau2_reml": 0.015098,
+        "Q": 6.924,
+        "Q_p": 0.2263474544910619,
+        "dl_hr": 1.0,
+        "log_reml_est": -0.00555563461105643,
+        "log_reml_se": 0.08613421862211623,
+        "log_hksj_se": 0.08613421862211623,
+        "trials": [
+          "ACOSOG Z0011",
+          "AMAROS",
+          "IBCSG 23-01",
+          "SOUND",
+          "NSABP B-32",
+          "NSABP B-51/RTOG 1304"
+        ]
+      },
+      "dfs_hr_reml": {
+        "k": 8,
+        "hr": 0.989,
+        "reml_ci_lo": 0.893,
+        "reml_ci_hi": 1.095,
+        "reml_p": 0.8324137793751553,
+        "hksj_ci_lo": 0.874,
+        "hksj_ci_hi": 1.119,
+        "hksj_p": 0.8384428119661864,
+        "I2_reml": 19.5,
+        "tau2_reml": 0.004152,
+        "Q": 7.557,
+        "Q_p": 0.3732355299673829,
+        "dl_hr": 0.994,
+        "log_reml_est": -0.011026809183980786,
+        "log_reml_se": 0.05210989226431377,
+        "log_hksj_se": 0.05210989226431377
+      },
+      "dfs_hr_trials": [
+        "ACOSOG Z0011",
+        "AMAROS",
+        "IBCSG 23-01",
+        "SENOMAC",
+        "SOUND",
+        "INSEMA",
+        "NSABP B-32",
+        "NSABP B-51/RTOG 1304"
+      ],
+      "loo_lrr_hr_published": [],
+      "loo_os_hr": [
+        {
+          "omitted": "ACOSOG Z0011",
+          "hr": 1.045,
+          "reml_ci": [
+            0.86,
+            1.268
+          ],
+          "I2": 38.5
+        },
+        {
+          "omitted": "AMAROS",
+          "hr": 0.95,
+          "reml_ci": [
+            0.763,
+            1.182
+          ],
+          "I2": 46.6
+        },
+        {
+          "omitted": "IBCSG 23-01",
+          "hr": 1.053,
+          "reml_ci": [
+            0.884,
+            1.255
+          ],
+          "I2": 32.0
+        },
+        {
+          "omitted": "NSABP B-32",
+          "hr": 0.937,
+          "reml_ci": [
+            0.768,
+            1.144
+          ],
+          "I2": 30.2
+        },
+        {
+          "omitted": "NSABP B-51/RTOG 1304",
+          "hr": 1.017,
+          "reml_ci": [
+            0.827,
+            1.25
+          ],
+          "I2": 51.2
+        }
+      ]
+    },
+    "Track 2: Randomized RT Omission": {
+      "n_rcts": 5,
+      "reg_n_total": 4875,
+      "randomized_n_total": 4875,
+      "pub_itt_n_total": 4539,
+      "mature_10yr_rcts": 4,
+      "observed_5yr_ard_summary": {
+        "k": 3,
+        "trials": [
+          "PRIME II",
+          "CALGB 9343",
+          "Fyles/Toronto"
+        ],
+        "values_pp": [
+          2.8,
+          3.0,
+          7.1
+        ],
+        "median_pp": 3.0,
+        "range_pp": [
+          2.8,
+          7.1
+        ],
+        "n_weighted_mean_pp": 4.06
+      },
+      "verified_ci_5yr_ard_reml": {},
+      "observed_8yr_ard_summary": {
+        "k": 1,
+        "trials": [
+          "NSABP B-21"
+        ],
+        "values_pp": [
+          13.7
+        ]
+      },
+      "observed_10yr_ard_summary": {
+        "k": 2,
+        "trials": [
+          "PRIME II",
+          "CALGB 9343"
+        ],
+        "values_pp": [
+          8.6,
+          8.0
+        ],
+        "median_pp": 8.3,
+        "range_pp": [
+          8.0,
+          8.6
+        ],
+        "n_weighted_mean_pp": 8.41
+      },
+      "verified_ci_10yr_ard_reml": {},
+      "supplementary_10yr_ard_censoring_envelope": {
+        "uncensored_binomial_1.00": {
+          "reml_est_pp": 8.42,
+          "reml_ci_pp": [
+            6.46,
+            10.39
+          ],
+          "hksj_ci_pp": [
+            -4.32,
+            21.17
+          ]
+        },
+        "conservative_censoring_0.50": {
+          "reml_est_pp": 8.42,
+          "reml_ci_pp": [
+            5.64,
+            11.21
+          ],
+          "hksj_ci_pp": [
+            -9.6,
+            26.45
+          ]
+        }
+      },
+      "lrr_hr_published_reml": {
+        "k": 4,
+        "hr": 5.424,
+        "reml_ci_lo": 2.917,
+        "reml_ci_hi": 10.087,
+        "reml_p": 9.189868783587534e-08,
+        "hksj_ci_lo": 1.981,
+        "hksj_ci_hi": 14.852,
+        "hksj_p": 0.012826348705548026,
+        "I2_reml": 64.6,
+        "tau2_reml": 0.252651,
+        "Q": 8.86,
+        "Q_p": 0.031212059250091063,
+        "dl_hr": 5.445,
+        "log_reml_est": 1.6908432066957209,
+        "log_reml_se": 0.3165154909809637,
+        "log_hksj_se": 0.3165154909809637
+      },
+      "lrr_hr_published_trials": [
+        "PRIME II",
+        "Fyles/Toronto",
+        "BASO II",
+        "NSABP B-21"
+      ],
+      "lrr_hr_all_stored_sensitivity": {
+        "k": 5,
+        "hr": 5.288,
+        "reml_ci_lo": 3.205,
+        "reml_ci_hi": 8.723,
+        "reml_p": 7.029130621520514e-11,
+        "hksj_ci_lo": 2.602,
+        "hksj_ci_hi": 10.746,
+        "hksj_p": 0.00285718582677869,
+        "I2_reml": 54.0,
+        "tau2_reml": 0.171476,
+        "Q": 8.951,
+        "Q_p": 0.06232482192662418,
+        "dl_hr": 5.302,
+        "log_reml_est": 1.665380195851034,
+        "log_reml_se": 0.25542506588214103,
+        "log_hksj_se": 0.25542506588214103
+      },
+      "lrr_hr_published_10yr_only_sensitivity": {
+        "k": 2,
+        "hr": 5.003,
+        "reml_ci_lo": 1.341,
+        "reml_ci_hi": 18.666,
+        "reml_p": 0.01655405415003471,
+        "hksj_ci_lo": 0.001,
+        "hksj_ci_hi": 25494.916,
+        "hksj_p": 0.2516651171334638,
+        "I2_reml": 84.0,
+        "tau2_reml": 0.763935,
+        "Q": 6.255,
+        "Q_p": 0.01238216029919356,
+        "dl_hr": 5.003,
+        "log_reml_est": 1.6099868146434504,
+        "log_reml_se": 0.6718172448669331,
+        "log_hksj_se": 0.671817249103568,
+        "trials": [
+          "PRIME II",
+          "BASO II"
+        ]
+      },
+      "os_hr_reml": {},
+      "os_hr_trials": [],
+      "os_hr_all_stored_sensitivity": {
+        "k": 3,
+        "hr": 1.018,
+        "reml_ci_lo": 0.853,
+        "reml_ci_hi": 1.214,
+        "reml_p": 0.8430721249346489,
+        "hksj_ci_lo": 0.691,
+        "hksj_ci_hi": 1.499,
+        "hksj_p": 0.8613689730253961,
+        "I2_reml": 0.0,
+        "tau2_reml": 0.0,
+        "Q": 0.047,
+        "Q_p": 0.9767047796650213,
+        "dl_hr": 1.018,
+        "log_reml_est": 0.01780419620696061,
+        "log_reml_se": 0.08993589323556171,
+        "log_hksj_se": 0.08993589323556171,
+        "trials": [
+          "PRIME II",
+          "CALGB 9343",
+          "NSABP B-21"
+        ]
+      },
+      "dfs_hr_reml": {},
+      "dfs_hr_trials": [],
+      "loo_lrr_hr_published": [
+        {
+          "omitted": "PRIME II",
+          "hr": 4.504,
+          "reml_ci": [
+            2.368,
+            8.568
+          ],
+          "I2": 61.5
+        },
+        {
+          "omitted": "Fyles/Toronto",
+          "hr": 4.898,
+          "reml_ci": [
+            2.315,
+            10.363
+          ],
+          "I2": 71.6
+        },
+        {
+          "omitted": "BASO II",
+          "hr": 7.082,
+          "reml_ci": [
+            4.408,
+            11.378
+          ],
+          "I2": 0.0
+        },
+        {
+          "omitted": "NSABP B-21",
+          "hr": 5.702,
+          "reml_ci": [
+            2.365,
+            13.748
+          ],
+          "I2": 73.9
+        }
+      ],
+      "loo_os_hr": []
+    },
+    "Track 3A: EBRT/Brachy PBI & Hypo WBI": {
+      "n_rcts": 8,
+      "reg_n_total": 16401,
+      "randomized_n_total": 16429,
+      "pub_itt_n_total": 14135,
+      "mature_10yr_rcts": 7,
+      "observed_5yr_ard_summary": {
+        "k": 5,
+        "trials": [
+          "GEC-ESTRO",
+          "APBI-IMRT-Florence",
+          "OCOG Hypofractionation",
+          "FAST-Forward",
+          "IMPORT LOW"
+        ],
+        "values_pp": [
+          0.52,
+          0.0,
+          -0.4,
+          -0.7,
+          -0.38
+        ],
+        "median_pp": -0.38,
+        "range_pp": [
+          -0.7,
+          0.52
+        ],
+        "n_weighted_mean_pp": -0.33
+      },
+      "verified_ci_5yr_ard_reml": {
+        "k": 4,
+        "trials": [
+          "GEC-ESTRO",
+          "OCOG Hypofractionation",
+          "FAST-Forward",
+          "IMPORT LOW"
+        ],
+        "reml_est_pp": -0.36,
+        "reml_ci_lo_pp": -0.87,
+        "reml_ci_hi_pp": 0.16,
+        "reml_p": 0.1716595532661519,
+        "hksj_ci_lo_pp": -1.19,
+        "hksj_ci_hi_pp": 0.48,
+        "hksj_p": 0.2650794038084055,
+        "I2_reml": 0.0,
+        "tau2_reml": 0.0,
+        "asym_max_hw_reml_pp": [
+          -0.28,
+          -0.91,
+          0.35
+        ],
+        "raw_reml_est": -0.35766612171733414,
+        "raw_reml_se": 0.26166401591182586,
+        "raw_hksj_se": 0.26166401591182586
+      },
+      "observed_8yr_ard_summary": {
+        "k": 1,
+        "trials": [
+          "RAPID"
+        ],
+        "values_pp": [
+          0.2
+        ]
+      },
+      "observed_10yr_ard_summary": {
+        "k": 6,
+        "trials": [
+          "NSABP B-39/RTOG 0413",
+          "GEC-ESTRO",
+          "APBI-IMRT-Florence",
+          "OCOG Hypofractionation",
+          "FAST-Forward",
+          "IMPORT LOW"
+        ],
+        "values_pp": [
+          0.7,
+          1.93,
+          1.2,
+          -0.5,
+          -1.5,
+          0.16
+        ],
+        "median_pp": 0.43,
+        "range_pp": [
+          -1.5,
+          1.93
+        ],
+        "n_weighted_mean_pp": 0.12
+      },
+      "verified_ci_10yr_ard_reml": {
+        "k": 3,
+        "trials": [
+          "GEC-ESTRO",
+          "OCOG Hypofractionation",
+          "IMPORT LOW"
+        ],
+        "reml_est_pp": 0.76,
+        "reml_ci_lo_pp": -0.7,
+        "reml_ci_hi_pp": 2.22,
+        "reml_p": 0.30654961460179675,
+        "hksj_ci_lo_pp": -2.45,
+        "hksj_ci_hi_pp": 3.97,
+        "hksj_p": 0.41409063064478924,
+        "I2_reml": 20.4,
+        "tau2_reml": 0.34837,
+        "asym_max_hw_reml_pp": [
+          0.85,
+          -0.73,
+          2.43
+        ],
+        "raw_reml_est": 0.7625695800591525,
+        "raw_reml_se": 0.7457974951979227,
+        "raw_hksj_se": 0.7457974951979227
+      },
+      "supplementary_10yr_ard_censoring_envelope": {
+        "uncensored_binomial_1.00": {
+          "reml_est_pp": 0.23,
+          "reml_ci_pp": [
+            -0.91,
+            1.37
+          ],
+          "hksj_ci_pp": [
+            -1.26,
+            1.73
+          ]
+        },
+        "conservative_censoring_0.50": {
+          "reml_est_pp": 0.26,
+          "reml_ci_pp": [
+            -0.89,
+            1.41
+          ],
+          "hksj_ci_pp": [
+            -1.25,
+            1.77
+          ]
+        }
+      },
+      "lrr_hr_published_reml": {
+        "k": 6,
+        "hr": 1.041,
+        "reml_ci_lo": 0.831,
+        "reml_ci_hi": 1.305,
+        "reml_p": 0.726450731134862,
+        "hksj_ci_lo": 0.774,
+        "hksj_ci_hi": 1.4,
+        "hksj_p": 0.7407049971220003,
+        "I2_reml": 14.7,
+        "tau2_reml": 0.012097,
+        "Q": 5.739,
+        "Q_p": 0.33244656480658474,
+        "dl_hr": 1.043,
+        "log_reml_est": 0.04032953421678871,
+        "log_reml_se": 0.11527640712800714,
+        "log_hksj_se": 0.11527640712800714
+      },
+      "lrr_hr_published_trials": [
+        "NSABP B-39/RTOG 0413",
+        "RAPID",
+        "APBI-IMRT-Florence",
+        "OCOG Hypofractionation",
+        "FAST-Forward",
+        "IMPORT LOW"
+      ],
+      "lrr_hr_all_stored_sensitivity": {
+        "k": 8,
+        "hr": 1.115,
+        "reml_ci_lo": 0.894,
+        "reml_ci_hi": 1.39,
+        "reml_p": 0.33443074935004036,
+        "hksj_ci_lo": 0.837,
+        "hksj_ci_hi": 1.485,
+        "hksj_p": 0.4000405814043113,
+        "I2_reml": 16.0,
+        "tau2_reml": 0.01612,
+        "Q": 9.381,
+        "Q_p": 0.22645912267561202,
+        "dl_hr": 1.116,
+        "log_reml_est": 0.1086549515990206,
+        "log_reml_se": 0.1125692369626751,
+        "log_hksj_se": 0.12127368789012921
+      },
+      "lrr_hr_published_10yr_only_sensitivity": {
+        "k": 3,
+        "hr": 1.129,
+        "reml_ci_lo": 0.887,
+        "reml_ci_hi": 1.439,
+        "reml_p": 0.32406139967696856,
+        "hksj_ci_lo": 0.664,
+        "hksj_ci_hi": 1.921,
+        "hksj_p": 0.42801912985153956,
+        "I2_reml": 0.0,
+        "tau2_reml": 0.0,
+        "Q": 1.502,
+        "Q_p": 0.4717833869869824,
+        "dl_hr": 1.129,
+        "log_reml_est": 0.12173068552132986,
+        "log_reml_se": 0.12344081602566832,
+        "log_hksj_se": 0.12344081602566832,
+        "trials": [
+          "NSABP B-39/RTOG 0413",
+          "APBI-IMRT-Florence",
+          "OCOG Hypofractionation"
+        ]
+      },
+      "os_hr_reml": {
+        "k": 4,
+        "hr": 1.017,
+        "reml_ci_lo": 0.873,
+        "reml_ci_hi": 1.184,
+        "reml_p": 0.8307938741479197,
+        "hksj_ci_lo": 0.794,
+        "hksj_ci_hi": 1.303,
+        "hksj_p": 0.8444924826665788,
+        "I2_reml": 0.0,
+        "tau2_reml": 0.0,
+        "Q": 0.761,
+        "Q_p": 0.858874315923155,
+        "dl_hr": 1.017,
+        "log_reml_est": 0.01662970468514866,
+        "log_reml_se": 0.0778239975261458,
+        "log_hksj_se": 0.0778239975261458
+      },
+      "os_hr_trials": [
+        "NSABP B-39/RTOG 0413",
+        "APBI-IMRT-Florence",
+        "FAST-Forward",
+        "IMPORT LOW"
+      ],
+      "os_hr_all_stored_sensitivity": {
+        "k": 4,
+        "hr": 1.017,
+        "reml_ci_lo": 0.873,
+        "reml_ci_hi": 1.184,
+        "reml_p": 0.8307938741479197,
+        "hksj_ci_lo": 0.794,
+        "hksj_ci_hi": 1.303,
+        "hksj_p": 0.8444924826665788,
+        "I2_reml": 0.0,
+        "tau2_reml": 0.0,
+        "Q": 0.761,
+        "Q_p": 0.858874315923155,
+        "dl_hr": 1.017,
+        "log_reml_est": 0.01662970468514866,
+        "log_reml_se": 0.0778239975261458,
+        "log_hksj_se": 0.0778239975261458,
+        "trials": [
+          "NSABP B-39/RTOG 0413",
+          "APBI-IMRT-Florence",
+          "FAST-Forward",
+          "IMPORT LOW"
+        ]
+      },
+      "dfs_hr_reml": {},
+      "dfs_hr_trials": [],
+      "loo_lrr_hr_published": [
+        {
+          "omitted": "NSABP B-39/RTOG 0413",
+          "hr": 0.951,
+          "reml_ci": [
+            0.72,
+            1.256
+          ],
+          "I2": 8.8
+        },
+        {
+          "omitted": "RAPID",
+          "hr": 0.981,
+          "reml_ci": [
+            0.74,
+            1.301
+          ],
+          "I2": 26.8
+        },
+        {
+          "omitted": "APBI-IMRT-Florence",
+          "hr": 1.014,
+          "reml_ci": [
+            0.794,
+            1.295
+          ],
+          "I2": 23.7
+        },
+        {
+          "omitted": "OCOG Hypofractionation",
+          "hr": 1.064,
+          "reml_ci": [
+            0.797,
+            1.42
+          ],
+          "I2": 25.2
+        },
+        {
+          "omitted": "FAST-Forward",
+          "hr": 1.129,
+          "reml_ci": [
+            0.913,
+            1.395
+          ],
+          "I2": 0.0
+        },
+        {
+          "omitted": "IMPORT LOW",
+          "hr": 1.066,
+          "reml_ci": [
+            0.848,
+            1.339
+          ],
+          "I2": 15.1
+        }
+      ],
+      "loo_os_hr": [
+        {
+          "omitted": "NSABP B-39/RTOG 0413",
+          "hr": 0.946,
+          "reml_ci": [
+            0.754,
+            1.186
+          ],
+          "I2": 0.0
+        },
+        {
+          "omitted": "APBI-IMRT-Florence",
+          "hr": 1.021,
+          "reml_ci": [
+            0.873,
+            1.195
+          ],
+          "I2": 0.0
+        },
+        {
+          "omitted": "FAST-Forward",
+          "hr": 1.04,
+          "reml_ci": [
+            0.869,
+            1.245
+          ],
+          "I2": 0.0
+        },
+        {
+          "omitted": "IMPORT LOW",
+          "hr": 1.032,
+          "reml_ci": [
+            0.877,
+            1.213
+          ],
+          "I2": 0.0
+        }
+      ]
+    },
+    "Track 3B: Single-Dose IORT": {
+      "n_rcts": 2,
+      "reg_n_total": 4756,
+      "randomized_n_total": 4756,
+      "pub_itt_n_total": 3603,
+      "mature_10yr_rcts": 1,
+      "observed_5yr_ard_summary": {
+        "k": 2,
+        "trials": [
+          "TARGIT-A",
+          "ELIOT"
+        ],
+        "values_pp": [
+          1.16,
+          3.7
+        ],
+        "median_pp": 2.43,
+        "range_pp": [
+          1.16,
+          3.7
+        ],
+        "n_weighted_mean_pp": 2.08
+      },
+      "verified_ci_5yr_ard_reml": {
+        "k": 1,
+        "trials": [
+          "TARGIT-A"
+        ],
+        "reml_est_pp": 1.16,
+        "reml_ci_lo_pp": 0.16,
+        "reml_ci_hi_pp": 2.16,
+        "reml_p": 0.0229889528861086,
+        "hksj_ci_lo_pp": 0.16,
+        "hksj_ci_hi_pp": 2.16,
+        "hksj_p": 0.0229889528861086,
+        "I2_reml": 0.0,
+        "tau2_reml": 0.0,
+        "asym_max_hw_reml_pp": [
+          1.16,
+          0.16,
+          2.16
+        ],
+        "raw_reml_est": 1.16,
+        "raw_reml_se": 0.5102,
+        "raw_hksj_se": 0.5102
+      },
+      "observed_8yr_ard_summary": {
+        "k": 0,
+        "trials": [],
+        "values_pp": []
+      },
+      "observed_10yr_ard_summary": {
+        "k": 1,
+        "trials": [
+          "ELIOT"
+        ],
+        "values_pp": [
+          7.0
+        ],
+        "median_pp": 7.0,
+        "range_pp": [
+          7.0,
+          7.0
+        ],
+        "n_weighted_mean_pp": 7.0
+      },
+      "verified_ci_10yr_ard_reml": {},
+      "supplementary_10yr_ard_censoring_envelope": {},
+      "lrr_hr_published_reml": {
+        "k": 1,
+        "hr": 4.62,
+        "reml_ci_lo": 2.682,
+        "reml_ci_hi": 7.957,
+        "reml_p": 3.4465738129361084e-08,
+        "hksj_ci_lo": 2.682,
+        "hksj_ci_hi": 7.957,
+        "hksj_p": 3.4465738129361084e-08,
+        "I2_reml": 0.0,
+        "tau2_reml": 0.0,
+        "Q": 0.0,
+        "Q_p": 1.0,
+        "dl_hr": 4.62,
+        "log_reml_est": 1.5303947050936475,
+        "log_reml_se": 0.2773916109480567,
+        "log_hksj_se": 0.2773916109480567
+      },
+      "lrr_hr_published_trials": [
+        "ELIOT"
+      ],
+      "lrr_hr_all_stored_sensitivity": {
+        "k": 2,
+        "hr": 3.325,
+        "reml_ci_lo": 1.628,
+        "reml_ci_hi": 6.794,
+        "reml_p": 0.0009794308277139912,
+        "hksj_ci_lo": 0.032,
+        "hksj_ci_hi": 341.41,
+        "hksj_p": 0.18751012030867922,
+        "I2_reml": 61.1,
+        "tau2_reml": 0.164055,
+        "Q": 2.57,
+        "Q_p": 0.10892112990405634,
+        "dl_hr": 3.325,
+        "log_reml_est": 1.2015565302148232,
+        "log_reml_se": 0.3645090474504932,
+        "log_hksj_se": 0.3645090474504932
+      },
+      "lrr_hr_published_10yr_only_sensitivity": {
+        "k": 1,
+        "hr": 4.62,
+        "reml_ci_lo": 2.682,
+        "reml_ci_hi": 7.957,
+        "reml_p": 3.4465738129361084e-08,
+        "hksj_ci_lo": 2.682,
+        "hksj_ci_hi": 7.957,
+        "hksj_p": 3.4465738129361084e-08,
+        "I2_reml": 0.0,
+        "tau2_reml": 0.0,
+        "Q": 0.0,
+        "Q_p": 1.0,
+        "dl_hr": 4.62,
+        "log_reml_est": 1.5303947050936475,
+        "log_reml_se": 0.2773916109480567,
+        "log_hksj_se": 0.2773916109480567,
+        "trials": [
+          "ELIOT"
+        ]
+      },
+      "os_hr_reml": {
+        "k": 2,
+        "hr": 0.911,
+        "reml_ci_lo": 0.729,
+        "reml_ci_hi": 1.138,
+        "reml_p": 0.4112615209873053,
+        "hksj_ci_lo": 0.215,
+        "hksj_ci_hi": 3.86,
+        "hksj_p": 0.5621209761427028,
+        "I2_reml": 26.8,
+        "tau2_reml": 0.006974,
+        "Q": 1.367,
+        "Q_p": 0.24238993007285592,
+        "dl_hr": 0.911,
+        "log_reml_est": -0.09338653088123652,
+        "log_reml_se": 0.11365376451332619,
+        "log_hksj_se": 0.11365376642045963
+      },
+      "os_hr_trials": [
+        "TARGIT-A",
+        "ELIOT"
+      ],
+      "os_hr_all_stored_sensitivity": {
+        "k": 2,
+        "hr": 0.911,
+        "reml_ci_lo": 0.729,
+        "reml_ci_hi": 1.138,
+        "reml_p": 0.4112615209873053,
+        "hksj_ci_lo": 0.215,
+        "hksj_ci_hi": 3.86,
+        "hksj_p": 0.5621209761427028,
+        "I2_reml": 26.8,
+        "tau2_reml": 0.006974,
+        "Q": 1.367,
+        "Q_p": 0.24238993007285592,
+        "dl_hr": 0.911,
+        "log_reml_est": -0.09338653088123652,
+        "log_reml_se": 0.11365376451332619,
+        "log_hksj_se": 0.11365376642045963,
+        "trials": [
+          "TARGIT-A",
+          "ELIOT"
+        ]
+      },
+      "dfs_hr_reml": {
+        "k": 1,
+        "hr": 0.88,
+        "reml_ci_lo": 0.691,
+        "reml_ci_hi": 1.121,
+        "reml_p": 0.3009085490706168,
+        "hksj_ci_lo": 0.691,
+        "hksj_ci_hi": 1.121,
+        "hksj_p": 0.3009085490706168,
+        "I2_reml": 0.0,
+        "tau2_reml": 0.0,
+        "Q": 0.0,
+        "Q_p": 1.0,
+        "dl_hr": 0.88,
+        "log_reml_est": -0.12783337150988489,
+        "log_reml_se": 0.12357175196040861,
+        "log_hksj_se": 0.12357175196040861
+      },
+      "dfs_hr_trials": [
+        "TARGIT-A"
+      ],
+      "loo_lrr_hr_published": [],
+      "loo_os_hr": []
+    }
+  },
+  "monotonic_5_to_10yr_delta_late_audit": [
+    {
+      "trial_name": "ACOSOG Z0011",
+      "track": "Track 1",
+      "subgroup": "Axillary SLN+ Omission",
+      "ard5_pp": -0.7,
+      "ard10_pp": -0.9,
+      "late_inc_deesc_pp": 2.0,
+      "late_inc_ctrl_pp": 2.2,
+      "delta_late_pp": -0.2,
+      "both_published_ci": false,
+      "se_basis": "uncensored_binomial_reference_not_pooled",
+      "se5_pp": 1.256,
+      "se10_pp": 1.56,
+      "correlation_bounded_intervals": {
+        "rho_0.0": {
+          "se": 2.003,
+          "ci_lo": -4.13,
+          "ci_hi": 3.73
+        },
+        "rho_0.5": {
+          "se": 1.432,
+          "ci_lo": -3.01,
+          "ci_hi": 2.61
+        },
+        "rho_0.8": {
+          "se": 0.936,
+          "ci_lo": -2.03,
+          "ci_hi": 1.63
+        },
+        "rho_1.0": {
+          "se": 0.303,
+          "ci_lo": -0.79,
+          "ci_hi": 0.39
+        }
+      },
+      "censoring_50pct_sensitivity_ci": {
+        "rho_0.0_ci": [
+          -5.75,
+          5.35
+        ],
+        "rho_0.8_ci": [
+          -2.79,
+          2.39
+        ],
+        "rho_1.0_ci": [
+          -1.04,
+          0.64
+        ]
+      }
+    },
+    {
+      "trial_name": "AMAROS",
+      "track": "Track 1",
+      "subgroup": "Axillary SLN+ Omission",
+      "ard5_pp": 0.76,
+      "ard10_pp": 0.89,
+      "late_inc_deesc_pp": 0.63,
+      "late_inc_ctrl_pp": 0.5,
+      "delta_late_pp": 0.13,
+      "both_published_ci": false,
+      "se_basis": "uncensored_binomial_reference_not_pooled",
+      "se5_pp": 0.48,
+      "se10_pp": 0.621,
+      "correlation_bounded_intervals": {
+        "rho_0.0": {
+          "se": 0.785,
+          "ci_lo": -1.41,
+          "ci_hi": 1.67
+        },
+        "rho_0.5": {
+          "se": 0.564,
+          "ci_lo": -0.98,
+          "ci_hi": 1.24
+        },
+        "rho_0.8": {
+          "se": 0.373,
+          "ci_lo": -0.6,
+          "ci_hi": 0.86
+        },
+        "rho_1.0": {
+          "se": 0.142,
+          "ci_lo": -0.15,
+          "ci_hi": 0.41
+        }
+      },
+      "censoring_50pct_sensitivity_ci": {
+        "rho_0.0_ci": [
+          -2.05,
+          2.31
+        ],
+        "rho_0.8_ci": [
+          -0.9,
+          1.16
+        ],
+        "rho_1.0_ci": [
+          -0.26,
+          0.52
+        ]
+      }
+    },
+    {
+      "trial_name": "CALGB 9343",
+      "track": "Track 2",
+      "subgroup": "Older ER+ RT Omission",
+      "ard5_pp": 3.0,
+      "ard10_pp": 8.0,
+      "late_inc_deesc_pp": 6.0,
+      "late_inc_ctrl_pp": 1.0,
+      "delta_late_pp": 5.0,
+      "both_published_ci": false,
+      "se_basis": "uncensored_binomial_reference_not_pooled",
+      "se5_pp": 1.231,
+      "se10_pp": 1.855,
+      "correlation_bounded_intervals": {
+        "rho_0.0": {
+          "se": 2.226,
+          "ci_lo": 0.64,
+          "ci_hi": 9.36
+        },
+        "rho_0.5": {
+          "se": 1.635,
+          "ci_lo": 1.8,
+          "ci_hi": 8.2
+        },
+        "rho_0.8": {
+          "se": 1.141,
+          "ci_lo": 2.76,
+          "ci_hi": 7.24
+        },
+        "rho_1.0": {
+          "se": 0.623,
+          "ci_lo": 3.78,
+          "ci_hi": 6.22
+        }
+      },
+      "censoring_50pct_sensitivity_ci": {
+        "rho_0.0_ci": [
+          -1.17,
+          11.17
+        ],
+        "rho_0.8_ci": [
+          1.84,
+          8.16
+        ],
+        "rho_1.0_ci": [
+          3.27,
+          6.73
+        ]
+      }
+    },
+    {
+      "trial_name": "GEC-ESTRO",
+      "track": "Track 3",
+      "subgroup": "Track 3A: EBRT/Brachy PBI & Hypo WBI",
+      "ard5_pp": 0.52,
+      "ard10_pp": 1.93,
+      "late_inc_deesc_pp": 2.07,
+      "late_inc_ctrl_pp": 0.66,
+      "delta_late_pp": 1.41,
+      "both_published_ci": true,
+      "se_basis": "symmetric_normal_SE_from_published_5yr_and_10yr_CIs",
+      "se5_pp": 0.63,
+      "se10_pp": 0.992,
+      "correlation_bounded_intervals": {
+        "rho_0.0": {
+          "se": 1.175,
+          "ci_lo": -0.89,
+          "ci_hi": 3.71
+        },
+        "rho_0.5": {
+          "se": 0.869,
+          "ci_lo": -0.29,
+          "ci_hi": 3.11
+        },
+        "rho_0.8": {
+          "se": 0.617,
+          "ci_lo": 0.2,
+          "ci_hi": 2.62
+        },
+        "rho_1.0": {
+          "se": 0.362,
+          "ci_lo": 0.7,
+          "ci_hi": 2.12
+        }
+      },
+      "censoring_50pct_sensitivity_ci": null
+    },
+    {
+      "trial_name": "APBI-IMRT-Florence",
+      "track": "Track 3",
+      "subgroup": "Track 3A: EBRT/Brachy PBI & Hypo WBI",
+      "ard5_pp": 0.0,
+      "ard10_pp": 1.2,
+      "late_inc_deesc_pp": 2.2,
+      "late_inc_ctrl_pp": 1.0,
+      "delta_late_pp": 1.2,
+      "both_published_ci": false,
+      "se_basis": "uncensored_binomial_reference_not_pooled",
+      "se5_pp": 1.066,
+      "se10_pp": 1.519,
+      "correlation_bounded_intervals": {
+        "rho_0.0": {
+          "se": 1.856,
+          "ci_lo": -2.44,
+          "ci_hi": 4.84
+        },
+        "rho_0.5": {
+          "se": 1.351,
+          "ci_lo": -1.45,
+          "ci_hi": 3.85
+        },
+        "rho_0.8": {
+          "se": 0.924,
+          "ci_lo": -0.61,
+          "ci_hi": 3.01
+        },
+        "rho_1.0": {
+          "se": 0.453,
+          "ci_lo": 0.31,
+          "ci_hi": 2.09
+        }
+      },
+      "censoring_50pct_sensitivity_ci": {
+        "rho_0.0_ci": [
+          -3.94,
+          6.34
+        ],
+        "rho_0.8_ci": [
+          -1.36,
+          3.76
+        ],
+        "rho_1.0_ci": [
+          -0.06,
+          2.46
+        ]
+      }
+    },
+    {
+      "trial_name": "OCOG Hypofractionation",
+      "track": "Track 3",
+      "subgroup": "Track 3A: EBRT/Brachy PBI & Hypo WBI",
+      "ard5_pp": -0.4,
+      "ard10_pp": -0.5,
+      "late_inc_deesc_pp": 3.4,
+      "late_inc_ctrl_pp": 3.5,
+      "delta_late_pp": -0.1,
+      "both_published_ci": true,
+      "se_basis": "symmetric_normal_SE_from_published_5yr_and_10yr_CIs",
+      "se5_pp": 0.995,
+      "se10_pp": 1.531,
+      "correlation_bounded_intervals": {
+        "rho_0.0": {
+          "se": 1.826,
+          "ci_lo": -3.68,
+          "ci_hi": 3.48
+        },
+        "rho_0.5": {
+          "se": 1.345,
+          "ci_lo": -2.74,
+          "ci_hi": 2.54
+        },
+        "rho_0.8": {
+          "se": 0.947,
+          "ci_lo": -1.96,
+          "ci_hi": 1.76
+        },
+        "rho_1.0": {
+          "se": 0.536,
+          "ci_lo": -1.15,
+          "ci_hi": 0.95
+        }
+      },
+      "censoring_50pct_sensitivity_ci": null
+    },
+    {
+      "trial_name": "FAST-Forward",
+      "track": "Track 3",
+      "subgroup": "Track 3A: EBRT/Brachy PBI & Hypo WBI",
+      "ard5_pp": -0.7,
+      "ard10_pp": -1.5,
+      "late_inc_deesc_pp": 0.7,
+      "late_inc_ctrl_pp": 1.5,
+      "delta_late_pp": -0.8,
+      "both_published_ci": false,
+      "se_basis": "uncensored_binomial_reference_not_pooled",
+      "se5_pp": 0.408,
+      "se10_pp": 0.637,
+      "correlation_bounded_intervals": {
+        "rho_0.0": {
+          "se": 0.756,
+          "ci_lo": -2.28,
+          "ci_hi": 0.68
+        },
+        "rho_0.5": {
+          "se": 0.559,
+          "ci_lo": -1.89,
+          "ci_hi": 0.29
+        },
+        "rho_0.8": {
+          "se": 0.395,
+          "ci_lo": -1.57,
+          "ci_hi": -0.03
+        },
+        "rho_1.0": {
+          "se": 0.228,
+          "ci_lo": -1.25,
+          "ci_hi": -0.35
+        }
+      },
+      "censoring_50pct_sensitivity_ci": {
+        "rho_0.0_ci": [
+          -2.74,
+          1.14
+        ],
+        "rho_0.8_ci": [
+          -2.02,
+          0.42
+        ],
+        "rho_1.0_ci": [
+          -1.76,
+          0.16
+        ]
+      }
+    },
+    {
+      "trial_name": "IMPORT LOW",
+      "track": "Track 3",
+      "subgroup": "Track 3A: EBRT/Brachy PBI & Hypo WBI",
+      "ard5_pp": -0.38,
+      "ard10_pp": 0.16,
+      "late_inc_deesc_pp": 2.5,
+      "late_inc_ctrl_pp": 1.7,
+      "delta_late_pp": 0.54,
+      "both_published_ci": true,
+      "se_basis": "symmetric_normal_SE_from_published_5yr_and_10yr_CIs",
+      "se5_pp": 0.444,
+      "se10_pp": 1.064,
+      "correlation_bounded_intervals": {
+        "rho_0.0": {
+          "se": 1.153,
+          "ci_lo": -1.72,
+          "ci_hi": 2.8
+        },
+        "rho_0.5": {
+          "se": 0.925,
+          "ci_lo": -1.27,
+          "ci_hi": 2.35
+        },
+        "rho_0.8": {
+          "se": 0.757,
+          "ci_lo": -0.94,
+          "ci_hi": 2.02
+        },
+        "rho_1.0": {
+          "se": 0.62,
+          "ci_lo": -0.67,
+          "ci_hi": 1.75
+        }
+      },
+      "censoring_50pct_sensitivity_ci": null
+    },
+    {
+      "trial_name": "ELIOT",
+      "track": "Track 3",
+      "subgroup": "Track 3B: Single-Dose IORT",
+      "ard5_pp": 3.7,
+      "ard10_pp": 7.0,
+      "late_inc_deesc_pp": 3.9,
+      "late_inc_ctrl_pp": 0.6,
+      "delta_late_pp": 3.3,
+      "both_published_ci": false,
+      "se_basis": "uncensored_binomial_reference_not_pooled",
+      "se5_pp": 0.833,
+      "se10_pp": 1.144,
+      "correlation_bounded_intervals": {
+        "rho_0.0": {
+          "se": 1.416,
+          "ci_lo": 0.53,
+          "ci_hi": 6.07
+        },
+        "rho_0.5": {
+          "se": 1.025,
+          "ci_lo": 1.29,
+          "ci_hi": 5.31
+        },
+        "rho_0.8": {
+          "se": 0.692,
+          "ci_lo": 1.94,
+          "ci_hi": 4.66
+        },
+        "rho_1.0": {
+          "se": 0.311,
+          "ci_lo": 2.69,
+          "ci_hi": 3.91
+        }
+      },
+      "censoring_50pct_sensitivity_ci": {
+        "rho_0.0_ci": [
+          -0.62,
+          7.22
+        ],
+        "rho_0.8_ci": [
+          1.38,
+          5.22
+        ],
+        "rho_1.0_ci": [
+          2.44,
+          4.16
+        ]
+      }
+    }
+  ],
+  "prime_ii_nonmonotonic_audit": {
+    "trial_name": "PRIME II",
+    "trial_id": "ISRCTN95889329",
+    "pmid_5yr": "25637340",
+    "pmid_10yr": "36791159",
+    "deesc_5yr_pct": 4.1,
+    "deesc_10yr_pct": 9.5,
+    "deesc_change_pp": 5.4,
+    "ctrl_5yr_pct": 1.3,
+    "ctrl_10yr_pct": 0.9,
+    "ctrl_change_pp": -0.4,
+    "ard5_pp": 2.8,
+    "ard10_pp": 8.6,
+    "reason_excluded_from_monotonic_delta_late": "Published control-arm IBTR decreased from 1.3% at 5 years (Lancet Oncol 2015) to 0.9% at 10 years (NEJM 2023) following analytic dataset/competing-risk update. Excluded from monotonic 5->10-year delta_late and piecewise hazard calculations; retained in the 11-trial native 10-year ARD map."
+  },
+  "nonparametric_z0011_rmtl": {
+    "source": "ACOSOG Z0011 open-access Table 3 (Giuliano et al., Ann Surg 2016, PMC5070540)",
+    "timepoints_yr": [
+      0.0,
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "alnd_cuminc_pct": [
+      0.0,
+      0.3,
+      2.4,
+      4.0,
+      6.2
+    ],
+    "slnd_cuminc_pct": [
+      0.0,
+      0.5,
+      0.7,
+      3.3,
+      5.3
+    ],
+    "alnd_rmtl10_trapezoid_mo": 4.392,
+    "alnd_rmtl10_frechet_bounds_mo": [
+      3.3,
+      5.484
+    ],
+    "slnd_rmtl10_trapezoid_mo": 3.402,
+    "slnd_rmtl10_frechet_bounds_mo": [
+      2.292,
+      4.512
+    ],
+    "delta_rmtl10_slnd_minus_alnd_trapezoid_mo": -0.99,
+    "method_note": "Direct nonparametric integration integral_0^10 F_LRR(t) dt without single-exponential hazard inversion."
+  },
+  "nonparametric_monotone_rmtl_bounds_9rcts": [
+    {
+      "trial_name": "ACOSOG Z0011",
+      "track": "Track 1",
+      "f5_deesc_pct": 3.3,
+      "f10_deesc_pct": 5.3,
+      "f5_ctrl_pct": 4.0,
+      "f10_ctrl_pct": 6.2,
+      "rmtl10_deesc_trapezoid_mo": 3.57,
+      "rmtl10_ctrl_trapezoid_mo": 4.26,
+      "delta_rmtl10_trapezoid_mo": -0.69,
+      "delta_rmtl10_frechet_envelope_mo": [
+        -4.14,
+        2.76
+      ]
+    },
+    {
+      "trial_name": "AMAROS",
+      "track": "Track 1",
+      "f5_deesc_pct": 1.19,
+      "f10_deesc_pct": 1.82,
+      "f5_ctrl_pct": 0.43,
+      "f10_ctrl_pct": 0.93,
+      "rmtl10_deesc_trapezoid_mo": 1.26,
+      "rmtl10_ctrl_trapezoid_mo": 0.537,
+      "delta_rmtl10_trapezoid_mo": 0.723,
+      "delta_rmtl10_frechet_envelope_mo": [
+        -0.102,
+        1.548
+      ]
+    },
+    {
+      "trial_name": "CALGB 9343",
+      "track": "Track 2",
+      "f5_deesc_pct": 4.0,
+      "f10_deesc_pct": 10.0,
+      "f5_ctrl_pct": 1.0,
+      "f10_ctrl_pct": 2.0,
+      "rmtl10_deesc_trapezoid_mo": 5.4,
+      "rmtl10_ctrl_trapezoid_mo": 1.2,
+      "delta_rmtl10_trapezoid_mo": 4.2,
+      "delta_rmtl10_frechet_envelope_mo": [
+        0.6,
+        7.8
+      ]
+    },
+    {
+      "trial_name": "GEC-ESTRO",
+      "track": "Track 3",
+      "f5_deesc_pct": 1.44,
+      "f10_deesc_pct": 3.51,
+      "f5_ctrl_pct": 0.92,
+      "f10_ctrl_pct": 1.58,
+      "rmtl10_deesc_trapezoid_mo": 1.917,
+      "rmtl10_ctrl_trapezoid_mo": 1.026,
+      "delta_rmtl10_trapezoid_mo": 0.891,
+      "delta_rmtl10_frechet_envelope_mo": [
+        -0.636,
+        2.418
+      ]
+    },
+    {
+      "trial_name": "APBI-IMRT-Florence",
+      "track": "Track 3",
+      "f5_deesc_pct": 1.5,
+      "f10_deesc_pct": 3.7,
+      "f5_ctrl_pct": 1.5,
+      "f10_ctrl_pct": 2.5,
+      "rmtl10_deesc_trapezoid_mo": 2.01,
+      "rmtl10_ctrl_trapezoid_mo": 1.65,
+      "delta_rmtl10_trapezoid_mo": 0.36,
+      "delta_rmtl10_frechet_envelope_mo": [
+        -1.5,
+        2.22
+      ]
+    },
+    {
+      "trial_name": "OCOG Hypofractionation",
+      "track": "Track 3",
+      "f5_deesc_pct": 2.8,
+      "f10_deesc_pct": 6.2,
+      "f5_ctrl_pct": 3.2,
+      "f10_ctrl_pct": 6.7,
+      "rmtl10_deesc_trapezoid_mo": 3.54,
+      "rmtl10_ctrl_trapezoid_mo": 3.93,
+      "delta_rmtl10_trapezoid_mo": -0.39,
+      "delta_rmtl10_frechet_envelope_mo": [
+        -4.26,
+        3.48
+      ]
+    },
+    {
+      "trial_name": "FAST-Forward",
+      "track": "Track 3",
+      "f5_deesc_pct": 1.4,
+      "f10_deesc_pct": 2.1,
+      "f5_ctrl_pct": 2.1,
+      "f10_ctrl_pct": 3.6,
+      "rmtl10_deesc_trapezoid_mo": 1.47,
+      "rmtl10_ctrl_trapezoid_mo": 2.34,
+      "delta_rmtl10_trapezoid_mo": -0.87,
+      "delta_rmtl10_frechet_envelope_mo": [
+        -2.58,
+        0.84
+      ]
+    },
+    {
+      "trial_name": "IMPORT LOW",
+      "track": "Track 3",
+      "f5_deesc_pct": 0.5,
+      "f10_deesc_pct": 3.0,
+      "f5_ctrl_pct": 1.1,
+      "f10_ctrl_pct": 2.8,
+      "rmtl10_deesc_trapezoid_mo": 1.2,
+      "rmtl10_ctrl_trapezoid_mo": 1.5,
+      "delta_rmtl10_trapezoid_mo": -0.3,
+      "delta_rmtl10_frechet_envelope_mo": [
+        -2.04,
+        1.44
+      ]
+    },
+    {
+      "trial_name": "ELIOT",
+      "track": "Track 3",
+      "f5_deesc_pct": 4.2,
+      "f10_deesc_pct": 8.1,
+      "f5_ctrl_pct": 0.5,
+      "f10_ctrl_pct": 1.1,
+      "rmtl10_deesc_trapezoid_mo": 4.95,
+      "rmtl10_ctrl_trapezoid_mo": 0.63,
+      "delta_rmtl10_trapezoid_mo": 4.32,
+      "delta_rmtl10_frechet_envelope_mo": [
+        1.56,
+        7.08
+      ]
+    }
+  ],
+  "ni_two_tier_audit_summary": {
+    "n_formal_oncologic_ni_equiv_rcts": 13,
+    "n_horizon_matched_plan_vs_obs": 8,
+    "n_below_planned_ctrl_rate": 7,
+    "median_ctrl_deflation_ratio": 0.48,
+    "iqr_ctrl_deflation_ratio": [
+      0.361,
+      0.72
+    ],
+    "local_rec_only_n_matched": 5,
+    "local_rec_only_n_below_plan": 4,
+    "local_rec_only_median_ratio": 0.44,
+    "rapid_exclusion_note": "RAPID planned 5-yr control IBTR (1.5%) vs published 8-yr primary control IBTR (2.8%) excluded from same-horizon deflation ratio to prevent exponential back-projection.",
+    "tier1_primary_ni_failed_trials": [
+      "NSABP B-39/RTOG 0413"
+    ],
+    "tier1_dual_margin_incompatibility_trials": [
+      "AMAROS",
+      "ELIOT"
+    ],
+    "tier1_stratum_dependent_trials": [
+      "TARGIT-A"
+    ],
+    "tier2_10yr_durability_watch_passed_5yr_ni_trials": [
+      "GEC-ESTRO",
+      "IMPORT LOW",
+      "ELIOT"
+    ],
+    "trials": [
+      {
+        "trial_name": "ACOSOG Z0011",
+        "track": "Track 1",
+        "design_type": "Non-inferiority",
+        "primary_ep": "Overall survival",
+        "is_local_rec_ep": false,
+        "ni_primary_horizon_yr": 5.0,
+        "plan_ctrl_prim_pct": 20.0,
+        "obs_ctrl_prim_pct": 8.2,
+        "plan_obs_horizon_matched": true,
+        "deflation_ratio": 0.41,
+        "ni_hr_margin": 1.3,
+        "ni_abs_margin_pp": 5.0,
+        "implied_abs_from_hr_pp": 2.33,
+        "implied_hr_from_abs": 1.65,
+        "implied_hr_over_prespecified_hr": 1.27,
+        "primary_abs_margin_met": true,
+        "primary_hr_test_met": true,
+        "protocol_ni_verdict": "Pass (5-yr OS HR 0.79; 10-yr OS HR 0.85)",
+        "tier1_primary_ni_failed": false,
+        "tier1_dual_margin_incompatibility": false,
+        "tier1_stratum_dependent": false,
+        "tier1_summary": "Passed primary-horizon protocol NI",
+        "tier2_10yr_durability_watch": false,
+        "tier2_durability_note": "No 10-year durability warning"
+      },
+      {
+        "trial_name": "AMAROS",
+        "track": "Track 1",
+        "design_type": "Non-inferiority",
+        "primary_ep": "5-year axillary recurrence",
+        "is_local_rec_ep": true,
+        "ni_primary_horizon_yr": 5.0,
+        "plan_ctrl_prim_pct": 2.0,
+        "obs_ctrl_prim_pct": 0.43,
+        "plan_obs_horizon_matched": true,
+        "deflation_ratio": 0.215,
+        "ni_hr_margin": 2.0,
+        "ni_abs_margin_pp": 2.0,
+        "implied_abs_from_hr_pp": 0.43,
+        "implied_hr_from_abs": 5.71,
+        "implied_hr_over_prespecified_hr": 2.85,
+        "primary_abs_margin_met": true,
+        "primary_hr_test_met": false,
+        "protocol_ni_verdict": "Split: 5-yr abs met (1.19% vs 0.43%); 5-yr HR underpowered (1-sided 95% CI 0.00-5.27)",
+        "tier1_primary_ni_failed": false,
+        "tier1_dual_margin_incompatibility": true,
+        "tier1_stratum_dependent": false,
+        "tier1_summary": "Constant-hazard dual-margin divergence (>=2x); Split 5-yr verdict: absolute met (1.19% vs 0.43%); HR underpowered (1-sided 95% CI 0.00-5.27)",
+        "tier2_10yr_durability_watch": false,
+        "tier2_durability_note": "10-yr axillary recurrence 1.82% vs 0.93% (+0.89 pp; 10-yr HR 1.71, 95% CI 0.67-4.39)"
+      },
+      {
+        "trial_name": "IBCSG 23-01",
+        "track": "Track 1",
+        "design_type": "Non-inferiority",
+        "primary_ep": "Disease-free survival",
+        "is_local_rec_ep": false,
+        "ni_primary_horizon_yr": 5.0,
+        "plan_ctrl_prim_pct": 30.0,
+        "obs_ctrl_prim_pct": 15.6,
+        "plan_obs_horizon_matched": true,
+        "deflation_ratio": 0.52,
+        "ni_hr_margin": 1.25,
+        "ni_abs_margin_pp": null,
+        "implied_abs_from_hr_pp": 3.5,
+        "implied_hr_from_abs": null,
+        "implied_hr_over_prespecified_hr": null,
+        "primary_abs_margin_met": null,
+        "primary_hr_test_met": true,
+        "protocol_ni_verdict": "Pass (5-yr DFS HR 0.78; 10-yr DFS HR 0.85)",
+        "tier1_primary_ni_failed": false,
+        "tier1_dual_margin_incompatibility": false,
+        "tier1_stratum_dependent": false,
+        "tier1_summary": "Passed primary-horizon protocol NI",
+        "tier2_10yr_durability_watch": false,
+        "tier2_durability_note": "No 10-year durability warning"
+      },
+      {
+        "trial_name": "SENOMAC",
+        "track": "Track 1",
+        "design_type": "Non-inferiority",
+        "primary_ep": "Recurrence-free survival (5-yr interim)",
+        "is_local_rec_ep": false,
+        "ni_primary_horizon_yr": 5.0,
+        "plan_ctrl_prim_pct": null,
+        "obs_ctrl_prim_pct": 11.3,
+        "plan_obs_horizon_matched": false,
+        "deflation_ratio": null,
+        "ni_hr_margin": 1.44,
+        "ni_abs_margin_pp": null,
+        "implied_abs_from_hr_pp": null,
+        "implied_hr_from_abs": null,
+        "implied_hr_over_prespecified_hr": null,
+        "primary_abs_margin_met": null,
+        "primary_hr_test_met": true,
+        "protocol_ni_verdict": "Pass",
+        "tier1_primary_ni_failed": false,
+        "tier1_dual_margin_incompatibility": false,
+        "tier1_stratum_dependent": false,
+        "tier1_summary": "Passed primary-horizon protocol NI",
+        "tier2_10yr_durability_watch": false,
+        "tier2_durability_note": "No 10-year durability warning"
+      },
+      {
+        "trial_name": "SOUND",
+        "track": "Track 1",
+        "design_type": "Non-inferiority",
+        "primary_ep": "5-year DDFS",
+        "is_local_rec_ep": false,
+        "ni_primary_horizon_yr": 5.0,
+        "plan_ctrl_prim_pct": 3.5,
+        "obs_ctrl_prim_pct": 2.3,
+        "plan_obs_horizon_matched": true,
+        "deflation_ratio": 0.657,
+        "ni_hr_margin": 1.74,
+        "ni_abs_margin_pp": 2.5,
+        "implied_abs_from_hr_pp": 1.67,
+        "implied_hr_from_abs": 2.11,
+        "implied_hr_over_prespecified_hr": 1.21,
+        "primary_abs_margin_met": true,
+        "primary_hr_test_met": true,
+        "protocol_ni_verdict": "Pass",
+        "tier1_primary_ni_failed": false,
+        "tier1_dual_margin_incompatibility": false,
+        "tier1_stratum_dependent": false,
+        "tier1_summary": "Passed primary-horizon protocol NI",
+        "tier2_10yr_durability_watch": false,
+        "tier2_durability_note": "No 10-year durability warning"
+      },
+      {
+        "trial_name": "INSEMA",
+        "track": "Track 1",
+        "design_type": "Non-inferiority",
+        "primary_ep": "5-year iDFS",
+        "is_local_rec_ep": false,
+        "ni_primary_horizon_yr": 5.0,
+        "plan_ctrl_prim_pct": null,
+        "obs_ctrl_prim_pct": 8.3,
+        "plan_obs_horizon_matched": false,
+        "deflation_ratio": null,
+        "ni_hr_margin": 1.271,
+        "ni_abs_margin_pp": null,
+        "implied_abs_from_hr_pp": null,
+        "implied_hr_from_abs": null,
+        "implied_hr_over_prespecified_hr": null,
+        "primary_abs_margin_met": null,
+        "primary_hr_test_met": true,
+        "protocol_ni_verdict": "Pass",
+        "tier1_primary_ni_failed": false,
+        "tier1_dual_margin_incompatibility": false,
+        "tier1_stratum_dependent": false,
+        "tier1_summary": "Passed primary-horizon protocol NI",
+        "tier2_10yr_durability_watch": false,
+        "tier2_durability_note": "No 10-year durability warning"
+      },
+      {
+        "trial_name": "NSABP B-39/RTOG 0413",
+        "track": "Track 3",
+        "design_type": "Equivalence",
+        "primary_ep": "10-year IBTR",
+        "is_local_rec_ep": true,
+        "ni_primary_horizon_yr": 10.0,
+        "plan_ctrl_prim_pct": 4.3,
+        "obs_ctrl_prim_pct": 3.9,
+        "plan_obs_horizon_matched": true,
+        "deflation_ratio": 0.907,
+        "ni_hr_margin": 1.5,
+        "ni_abs_margin_pp": null,
+        "implied_abs_from_hr_pp": 1.89,
+        "implied_hr_from_abs": null,
+        "implied_hr_over_prespecified_hr": null,
+        "primary_abs_margin_met": null,
+        "primary_hr_test_met": false,
+        "protocol_ni_verdict": "Fail (10-yr HR 90% CI UL 1.58 > 1.50)",
+        "tier1_primary_ni_failed": true,
+        "tier1_dual_margin_incompatibility": false,
+        "tier1_stratum_dependent": false,
+        "tier1_summary": "Failed primary 10-yr HR equivalence (90% CI UL 1.58 > 1.50)",
+        "tier2_10yr_durability_watch": false,
+        "tier2_durability_note": "No 10-year durability warning"
+      },
+      {
+        "trial_name": "RAPID",
+        "track": "Track 3",
+        "design_type": "Non-inferiority",
+        "primary_ep": "8-year IBTR",
+        "is_local_rec_ep": true,
+        "ni_primary_horizon_yr": 8.0,
+        "plan_ctrl_prim_pct": 1.5,
+        "obs_ctrl_prim_pct": 2.8,
+        "plan_obs_horizon_matched": false,
+        "deflation_ratio": null,
+        "ni_hr_margin": 2.02,
+        "ni_abs_margin_pp": 1.5,
+        "implied_abs_from_hr_pp": null,
+        "implied_hr_from_abs": 1.55,
+        "implied_hr_over_prespecified_hr": null,
+        "primary_abs_margin_met": true,
+        "primary_hr_test_met": true,
+        "protocol_ni_verdict": "Pass (excess late cosmetic toxicity)",
+        "tier1_primary_ni_failed": false,
+        "tier1_dual_margin_incompatibility": false,
+        "tier1_stratum_dependent": false,
+        "tier1_summary": "Passed primary-horizon protocol NI",
+        "tier2_10yr_durability_watch": false,
+        "tier2_durability_note": "No 10-year durability warning"
+      },
+      {
+        "trial_name": "GEC-ESTRO",
+        "track": "Track 3",
+        "design_type": "Non-inferiority",
+        "primary_ep": "5-year local recurrence",
+        "is_local_rec_ep": true,
+        "ni_primary_horizon_yr": 5.0,
+        "plan_ctrl_prim_pct": null,
+        "obs_ctrl_prim_pct": 0.92,
+        "plan_obs_horizon_matched": false,
+        "deflation_ratio": null,
+        "ni_hr_margin": null,
+        "ni_abs_margin_pp": 3.0,
+        "implied_abs_from_hr_pp": null,
+        "implied_hr_from_abs": 4.33,
+        "implied_hr_over_prespecified_hr": null,
+        "primary_abs_margin_met": true,
+        "primary_hr_test_met": null,
+        "protocol_ni_verdict": "Pass at 5 yr (10-yr durability watch: UL +3.87 pp)",
+        "tier1_primary_ni_failed": false,
+        "tier1_dual_margin_incompatibility": false,
+        "tier1_stratum_dependent": false,
+        "tier1_summary": "Passed primary-horizon protocol NI",
+        "tier2_10yr_durability_watch": true,
+        "tier2_durability_note": "5-yr protocol NI PASSED (UL +1.75 pp <= 3.0 pp); 10-yr durability/precision watch (10-yr ARD +1.93 pp, UL +3.87 pp > 5-yr reference \u2014 NOT formal NI failure)"
+      },
+      {
+        "trial_name": "FAST-Forward",
+        "track": "Track 3",
+        "design_type": "Non-inferiority",
+        "primary_ep": "5-year IBTR",
+        "is_local_rec_ep": true,
+        "ni_primary_horizon_yr": 5.0,
+        "plan_ctrl_prim_pct": 2.0,
+        "obs_ctrl_prim_pct": 2.1,
+        "plan_obs_horizon_matched": true,
+        "deflation_ratio": 1.05,
+        "ni_hr_margin": 1.81,
+        "ni_abs_margin_pp": 1.6,
+        "implied_abs_from_hr_pp": 1.67,
+        "implied_hr_from_abs": 1.78,
+        "implied_hr_over_prespecified_hr": 0.98,
+        "primary_abs_margin_met": true,
+        "primary_hr_test_met": true,
+        "protocol_ni_verdict": "Pass (confirmed at 10 yr)",
+        "tier1_primary_ni_failed": false,
+        "tier1_dual_margin_incompatibility": false,
+        "tier1_stratum_dependent": false,
+        "tier1_summary": "Passed primary-horizon protocol NI",
+        "tier2_10yr_durability_watch": false,
+        "tier2_durability_note": "No 10-year durability warning"
+      },
+      {
+        "trial_name": "IMPORT LOW",
+        "track": "Track 3",
+        "design_type": "Non-inferiority",
+        "primary_ep": "5-year IBTR",
+        "is_local_rec_ep": true,
+        "ni_primary_horizon_yr": 5.0,
+        "plan_ctrl_prim_pct": 2.5,
+        "obs_ctrl_prim_pct": 1.1,
+        "plan_obs_horizon_matched": true,
+        "deflation_ratio": 0.44,
+        "ni_hr_margin": 2.03,
+        "ni_abs_margin_pp": 2.5,
+        "implied_abs_from_hr_pp": 1.12,
+        "implied_hr_from_abs": 3.31,
+        "implied_hr_over_prespecified_hr": 1.63,
+        "primary_abs_margin_met": true,
+        "primary_hr_test_met": true,
+        "protocol_ni_verdict": "Pass at 5 yr (10-yr precision watch: +0.16 pp, UL +2.89 pp)",
+        "tier1_primary_ni_failed": false,
+        "tier1_dual_margin_incompatibility": false,
+        "tier1_stratum_dependent": false,
+        "tier1_summary": "Passed primary-horizon protocol NI",
+        "tier2_10yr_durability_watch": true,
+        "tier2_durability_note": "5-yr protocol NI PASSED (UL +0.90 pp <= 2.5 pp); 10-yr durability/precision watch (10-yr ARD +0.16 pp, UL +2.89 pp > 5-yr reference \u2014 NOT formal NI failure)"
+      },
+      {
+        "trial_name": "TARGIT-A",
+        "track": "Track 3",
+        "design_type": "Non-inferiority",
+        "primary_ep": "5-year local recurrence",
+        "is_local_rec_ep": true,
+        "ni_primary_horizon_yr": 5.0,
+        "plan_ctrl_prim_pct": null,
+        "obs_ctrl_prim_pct": 0.95,
+        "plan_obs_horizon_matched": false,
+        "deflation_ratio": null,
+        "ni_hr_margin": null,
+        "ni_abs_margin_pp": 2.5,
+        "implied_abs_from_hr_pp": null,
+        "implied_hr_from_abs": 3.68,
+        "implied_hr_over_prespecified_hr": null,
+        "primary_abs_margin_met": null,
+        "primary_hr_test_met": null,
+        "protocol_ni_verdict": "Stratum-dependent: Pass prepathology (+1.16 pp) / Fail delayed (+3.7 pp); overall 2014 +2.0 pp",
+        "tier1_primary_ni_failed": false,
+        "tier1_dual_margin_incompatibility": false,
+        "tier1_stratum_dependent": true,
+        "tier1_summary": "Stratum-dependent 5-yr NI verdict",
+        "tier2_10yr_durability_watch": false,
+        "tier2_durability_note": "No 10-year durability warning"
+      },
+      {
+        "trial_name": "ELIOT",
+        "track": "Track 3",
+        "design_type": "Equivalence",
+        "primary_ep": "5-year IBTR (<=7.5% ceiling)",
+        "is_local_rec_ep": true,
+        "ni_primary_horizon_yr": 5.0,
+        "plan_ctrl_prim_pct": 3.0,
+        "obs_ctrl_prim_pct": 0.5,
+        "plan_obs_horizon_matched": true,
+        "deflation_ratio": 0.167,
+        "ni_hr_margin": 2.5,
+        "ni_abs_margin_pp": 7.0,
+        "implied_abs_from_hr_pp": 0.75,
+        "implied_hr_from_abs": 15.55,
+        "implied_hr_over_prespecified_hr": 6.22,
+        "primary_abs_margin_met": true,
+        "primary_hr_test_met": false,
+        "protocol_ni_verdict": "5-yr ceiling met (4.2%<=7.5%; 2013 4.4%<=7.5%) despite 5-yr HR 9.3; 10-yr durability failure (8.1%, HR 4.62)",
+        "tier1_primary_ni_failed": false,
+        "tier1_dual_margin_incompatibility": true,
+        "tier1_stratum_dependent": false,
+        "tier1_summary": "Constant-hazard dual-margin divergence (>=2x); 5-yr ceiling met (4.2%<=7.5%; 2013 4.4%<=7.5%) despite 5-yr HR 9.3 (3.3-26.3)",
+        "tier2_10yr_durability_watch": true,
+        "tier2_durability_note": "10-yr durability failure: IBTR 8.1% vs 1.1% (+7.00 pp; 10-yr HR 4.62, 95% CI 2.68-7.95)"
+      }
+    ]
+  }
+}
