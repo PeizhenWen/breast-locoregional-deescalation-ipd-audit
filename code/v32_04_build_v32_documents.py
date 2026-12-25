@@ -1018,8 +1018,9 @@ def main():
                 f"0.8: {sc['rho_0.8_ci'][0]:+.2f},{sc['rho_0.8_ci'][1]:+.2f} | "
                 f"1.0: {sc['rho_1.0_ci'][0]:+.2f},{sc['rho_1.0_ci'][1]:+.2f}"
             )
+        d_trk = "Track 3B" if d["trial_name"] in ("ELIOT", "TARGIT-A") else ("Track 3A" if d["track"] == "Track 3" else d["track"])
         s2_rows.append([
-            f"{d['trial_name']} ({d['track']})",
+            f"{d['trial_name']} ({d_trk})",
             f"{d['ard5_pp']:+.2f} → {d['ard10_pp']:+.2f}",
             f"{d['delta_late_pp']:+.2f}",
             "Sym. SE from pub. CIs" if d["both_published_ci"] else "Uncensored binom. ref.*",
@@ -1072,8 +1073,9 @@ def main():
     ]
     # Include ALL 9 monotonic paired RCTs!
     for rb in m13["nonparametric_monotone_rmtl_bounds_9rcts"]:
+        rb_trk = "Track 3B" if rb["trial_name"] in ("ELIOT", "TARGIT-A") else ("Track 3A" if rb["track"] == "Track 3" else rb["track"])
         s3_rows.append([
-            f"Paired RCT (9/9): {rb['trial_name']} ({rb['track']})", "10 yr", "2-pt piecewise-linear & Fréchet bounds",
+            f"Paired RCT (9/9): {rb['trial_name']} ({rb_trk})", "10 yr", "2-pt piecewise-linear & Fréchet bounds",
             f"{rb['rmtl10_deesc_trapezoid_mo']:.2f} mo",
             f"{rb['rmtl10_ctrl_trapezoid_mo']:.2f} mo",
             f"Δ = {rb['delta_rmtl10_trapezoid_mo']:+.2f} [{rb['delta_rmtl10_frechet_envelope_mo'][0]:+.2f}, {rb['delta_rmtl10_frechet_envelope_mo'][1]:+.2f}]",
@@ -1303,7 +1305,7 @@ def main():
         ["PRISMA 11", "Study risk-of-bias assessment", "Section 2.1 & Table S6 (Cochrane RoB 2 domain summary across all 4 tracks)"],
         ["PRISMA 12–13", "Effect measures & synthesis methods (REML/HKSJ, sensitivities)", "Section 2.2 (Viechtbauer REML, Knapp–Hartung/Röver HKSJ, zero imputed SE multipliers; Table S5)"],
         ["PRISMA 14–15", "Reporting bias & certainty assessment", "Section 2.2 & Table S6 (k < 10 per track funnel-test limitation; registry-first census mitigation)"],
-        ["PRISMA 16–18", "Study selection flow, study characteristics & RoB results", "Section 3.1; Table 1; Table S1 & Table S6 (2,561 records → 23 RCTs)"],
+        ["PRISMA 16–18", "Study selection flow, study characteristics & RoB results", "Section 3.1; Table 1; Table S1 & Table S6 (2,568 records screened → 23 RCTs)"],
         ["PRISMA 19–22", "Individual results, synthesis results, reporting bias & certainty", "Sections 3.1–3.3; Figures 1–2; Tables 1–2; Tables S1–S3, S5–S6"],
         ["PRISMA 23–27", "Discussion, limitations, registration, funding, COI, open data/code", "Sections 4–5, Declarations (NSFC 82605349; open code/data; no prospective PROSPERO noted in Table S6)"],
         ["STROBE 1–3", "Observational cohort title/abstract, background & objectives", "Abstract & Section 1"],
