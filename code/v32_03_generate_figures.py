@@ -243,7 +243,7 @@ def build_figure_1(m13: dict, trials_df: pd.DataFrame):
         "†For k = 2 pools, HKSJ uses df = 1 (t_0.975 = 12.71); REML and sensitivity pools (incl. 10-yr-only & count-derived HRs) are in Table S5.",
         fontsize=6.8, color="#444444", linespacing=1.3
     )
-    fig.subplots_adjust(left=0.29, right=0.98, top=0.93, bottom=0.10)
+    fig.subplots_adjust(left=0.33, right=0.985, top=0.93, bottom=0.10)
     fig.savefig(FIG_DIR / "Figure_1.pdf", format="pdf", dpi=300)
     plt.close(fig)
 
