@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-A08 v3.2 (G2B-15 / P3_C1_REBUILD) — Modules 1–3 Clean Re-Implementation
+Modules 1–3 Clean Re-Implementation (23 Randomized Trials)
 Strict zero-P0 biostatistical architecture:
   1. ZERO arbitrary effective-sample-size multipliers (no 0.85/0.70/0.65 SE fabrication).
   2. ZERO single-exponential CIF-inverted RMST (-log(1-F)/t purged completely).
@@ -20,7 +20,7 @@ Strict zero-P0 biostatistical architecture:
   6. Nonparametric competing-risk RMTL = integral_0^tau F_k(t) dt (ACOSOG Z0011 open-access
      Table 3 5-timepoint integral + assumption-free monotone Fréchet/trapezoidal bounds for
      the 9 monotonic paired 5->10-yr RCTs; patient-level Aalen-Johansen METABRIC & KM
-     SCAN-B RMTL computed in v32_02_r_verification_and_rmtl.R).
+     SCAN-B RMTL computed in 04_r_verification_and_rmtl.R).
 """
 from __future__ import annotations
 
@@ -1046,7 +1046,7 @@ def main():
         rows.append(rec)
 
     df = pd.DataFrame(rows)
-    df.to_csv(RES_DIR / "v32_trials_23rcts_master.csv", index=False)
+    df.to_csv(RES_DIR / "trials_23rcts_master.csv", index=False)
 
     # 3. Track-Stratified Verified-Variance REML/HKSJ Meta-Analyses + Exact Observed Summaries
     groups = [
@@ -1383,7 +1383,7 @@ def main():
         })
 
     ni_df = pd.DataFrame(ni_audit_rows)
-    ni_df.to_csv(RES_DIR / "v32_ni_durability_audit.csv", index=False)
+    ni_df.to_csv(RES_DIR / "ni_durability_audit.csv", index=False)
 
     matched_defl = ni_df[ni_df["plan_obs_horizon_matched"] & ni_df["deflation_ratio"].notna()]["deflation_ratio"].to_numpy()
     matched_lr_defl = ni_df[ni_df["plan_obs_horizon_matched"] & ni_df["deflation_ratio"].notna() & ni_df["is_local_rec_ep"]]["deflation_ratio"].to_numpy()
@@ -1396,7 +1396,7 @@ def main():
 
     # 6. Write outputs
     out_json = {
-        "version": "v3.2.1_Arbitrated_BJS_3000w",
+        "version": "final_reproducible",
         "corpus_summary": {
             "total_pure_rcts": 23,
             "total_registry_n": 49459,
@@ -1447,8 +1447,8 @@ def main():
         },
     }
 
-    (RES_DIR / "v32_module1to3_rcts_meta_ni.json").write_text(json.dumps(out_json, indent=2), encoding="utf-8")
-    (RES_DIR / "v32_reml_inputs_for_r.json").write_text(json.dumps(reml_inputs_for_r, indent=2), encoding="utf-8")
+    (RES_DIR / "module1to3_rcts_meta_ni.json").write_text(json.dumps(out_json, indent=2), encoding="utf-8")
+    (RES_DIR / "reml_inputs_for_r.json").write_text(json.dumps(reml_inputs_for_r, indent=2), encoding="utf-8")
 
     # Sanity assertions
     assert out_json["corpus_summary"]["native_10yr_observed_rcts_count"] == 11
@@ -1457,7 +1457,7 @@ def main():
     assert out_json["corpus_summary"]["paired_monotonic_5_to_10yr_delta_late_count"] == 9
     assert prime_ii_nonmonotonic_audit is not None
 
-    print("=== v3.2 MODULE 1-3 COMPLETE (ZERO eff_frac, ZERO CIF-inverted RMST) ===")
+    print("=== MODULE 1-3 COMPLETE (ZERO eff_frac, ZERO CIF-inverted RMST) ===")
     print("Corpus:", json.dumps(out_json["corpus_summary"], indent=2))
     print("\n--- TRACK META-ANALYSES (VERIFIED-VARIANCE REML/HKSJ ONLY) ---")
     for gname, res in track_meta.items():

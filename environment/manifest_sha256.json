@@ -1,0 +1,50 @@
+{
+  "code/01_curate_and_model_23rcts.py": {
+    "bytes": 97239,
+    "sha256": "cb7f177e787d70155b4bf9c6433f02eeebba52c26d6d5a4a58a954ac36beec5f"
+  },
+  "code/02_realworld_scanb_metabric.py": {
+    "bytes": 30208,
+    "sha256": "4cc76f1f0028f2576a019e81fed3cc60ed83768777c9ced3a7aa0313a2da287c"
+  },
+  "code/03_metabric_competing_risks.R": {
+    "bytes": 14260,
+    "sha256": "675b4a3aecbc377a7e3dee96149056778fd599052249a7d11a67a4e01531e5f8"
+  },
+  "code/04_r_verification_and_rmtl.R": {
+    "bytes": 14490,
+    "sha256": "67cfe2afc36824b0dbe95791dc6811c37edda4620705abac670d39b9004e68e8"
+  },
+  "code/05_generate_figures.py": {
+    "bytes": 33462,
+    "sha256": "1cc6e22d16cf1181c251457473179a6cc89e5def1eca4ebec8757dc31ed17917"
+  },
+  "results/module1to3_rcts_meta_ni.json": {
+    "bytes": 55795,
+    "sha256": "facf552d902cdb97c38e39a6cdc5cd2f35c9ccbec1c1f4cd316e520cda452b95"
+  },
+  "results/module4_realworld_tef.json": {
+    "bytes": 38695,
+    "sha256": "bd8b7cd07932bd073497035b7a232c7774d6a09d6aaf703e4511ae3ed3ac66c2"
+  },
+  "results/module5_metabric_competing_risks.json": {
+    "bytes": 106416,
+    "sha256": "924fe34c799708989377fb149bf3329014b571035be23a8f4a07c358b4f71ceb"
+  },
+  "results/ni_durability_audit.csv": {
+    "bytes": 4184,
+    "sha256": "80732b92f10aa5070bd237362e9b7a0068ce5f6ba71b65925f2e801caf503597"
+  },
+  "results/r_verification_and_rmtl.json": {
+    "bytes": 21521,
+    "sha256": "b1ba64ee64abf71506f6799bfe3b73f673771b762582d73ea9fbbfbec9330ed6"
+  },
+  "results/reml_inputs_for_r.json": {
+    "bytes": 5260,
+    "sha256": "ca81a958779679c798fe1af5314395bcfbb2b2659900a00630f18c3ae3bd0776"
+  },
+  "results/trials_23rcts_master.csv": {
+    "bytes": 14640,
+    "sha256": "0767da301cccad64b79cf0fe49f11e7ef8e976596aa48690a608c7c7e2ba43ee"
+  }
+}

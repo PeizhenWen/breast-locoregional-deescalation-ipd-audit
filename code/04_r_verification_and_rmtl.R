@@ -1,5 +1,5 @@
 #!/usr/bin/env Rscript
-# A08 v3.2 (G2B-15) — Independent R Verification & Nonparametric Competing-Risk RMTL
+# Independent R 4.5.3 Verification & Nonparametric Competing-Risk RMTL
 # 1. Independently verifies ALL Python REML + modified HKSJ meta-analyses to < 1e-6.
 # 2. Computes exact patient-level nonparametric Aalen-Johansen RMTL = integral_0^tau F_k(t) dt
 #    (tau = 10 yr & 20 yr) on METABRIC (cmprsk::cuminc step integration, ZERO exponential inversion)
@@ -26,7 +26,7 @@ res_dir <- file.path(base_dir, "_WORK", "03_results")
 # ==============================================================================
 # PART 1: Independent Base-R REML + Modified HKSJ Cross-Verification
 # ==============================================================================
-reml_in <- fromJSON(file.path(res_dir, "v32_reml_inputs_for_r.json"), simplifyVector = FALSE)
+reml_in <- fromJSON(file.path(res_dir, "reml_inputs_for_r.json"), simplifyVector = FALSE)
 
 r_reml_hksj <- function(y, v) {
   y <- as.numeric(y)
@@ -268,7 +268,7 @@ for (nm in names(m4$scanb$strata_observed_outcomes)) {
 # PART 4: Updated Descriptive Bedside Anchors (METABRIC 10-yr NBCM vs Exact Track 2 Observed ARDs)
 # ==============================================================================
 m5 <- fromJSON(file.path(res_dir, "module5_metabric_competing_risks.json"), simplifyVector = FALSE)
-m13 <- fromJSON(file.path(res_dir, "v32_module1to3_rcts_meta_ni.json"), simplifyVector = FALSE)
+m13 <- fromJSON(file.path(res_dir, "module1to3_rcts_meta_ni.json"), simplifyVector = FALSE)
 t2_nwt <- as.numeric(m13$track_meta_analyses$`Track 2: Randomized RT Omission`$observed_10yr_ard_summary$n_weighted_mean_pp)
 t2_calgb <- 8.00
 t2_prime2 <- 8.60
@@ -320,8 +320,8 @@ out <- list(
   bedside_competing_mortality_anchors = bedside_anchors
 )
 
-write_json(out, file.path(res_dir, "v32_r_verification_and_rmtl.json"), auto_unbox = TRUE, pretty = TRUE)
-cat("=== v3.2 R VERIFICATION & NONPARAMETRIC RMTL COMPLETE ===\n")
+write_json(out, file.path(res_dir, "r_verification_and_rmtl.json"), auto_unbox = TRUE, pretty = TRUE)
+cat("=== R VERIFICATION & NONPARAMETRIC RMTL COMPLETE ===\n")
 cat("PRIME II-eligible METABRIC RMTL (10y / 20y):\n")
 cat(sprintf("  10y BCSM=%.2f mo, NBCM=%.2f mo (ratio=%.2f)\n",
             metabric_rmtl$PRIME_II_ALL$tau10$bcsm_rmtl_mo,
