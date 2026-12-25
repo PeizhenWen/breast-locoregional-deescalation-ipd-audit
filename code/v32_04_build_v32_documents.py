@@ -186,12 +186,14 @@ def add_booktabs_table(doc: Document, title: str, headers: list[str], rows: list
                 parts.append('<w:bottom w:val="single" w:sz="6" w:space="0" w:color="000000"/>')
             tcPr.append(parse_xml(f'<w:tcBorders {nsdecls("w")}>{"".join(parts)}</w:tcBorders>'))
         cell.vertical_alignment = WD_ALIGN_VERTICAL.TOP
-        p = cell.paragraphs[0]
-        p.paragraph_format.space_before = Pt(2 if top_rule else 0)
-        p.paragraph_format.space_after = Pt(0)
-        p.paragraph_format.line_spacing = 1.08
-        r = p.add_run(str(text))
-        set_run_tnr(r, size_pt=font_pt, bold=is_header, italic=is_italic)
+        lines = str(text).split("\n")
+        for li, line_txt in enumerate(lines):
+            p = cell.paragraphs[0] if li == 0 else cell.add_paragraph()
+            p.paragraph_format.space_before = Pt(2 if (li == 0 and top_rule) else 0)
+            p.paragraph_format.space_after = Pt(1.2 if li < len(lines) - 1 else 0)
+            p.paragraph_format.line_spacing = 1.08
+            r = p.add_run(line_txt)
+            set_run_tnr(r, size_pt=font_pt, bold=is_header, italic=is_italic)
 
     hdr_row = tbl.rows[0]
     trPr = hdr_row._tr.get_or_add_trPr()
@@ -303,13 +305,13 @@ def main():
     abs_me = (
         f"We audited 23 phase 3 randomized trials ({cs['total_published_randomized_n']:,} randomized; "
         f"{cs['total_pub_primary_analyzed_n']:,} analyzed; single-arm LUMINA quarantined) alongside SCAN-B "
-        "(6,660 follow-up; 5,033 recurrence) and METABRIC (1,980 vital status). Random-effects syntheses "
+        "(6,660 follow-up; 5,033 with RFi data) and METABRIC (1,980 vital status). Random-effects syntheses "
         "(REML/HKSJ) used published confidence intervals exclusively, paired with nonparametric restricted mean "
         "time lost and horizon-matched non-inferiority calibration."
     )
     abs_re = (
-        "Across 11 trials with native 10-year locoregional recurrence (LRR), WBI omission incurred +8.00 "
-        "(CALGB 9343) to +8.60 percentage points (PRIME II; pooled Track 2 HR 5.42, 95% CI 2.92–10.09) "
+        "Across 11 trials with native 10-year locoregional/regional recurrence (LRR), WBI omission incurred +8.00 "
+        "(CALGB 9343) to +8.60 percentage points (PRIME II; pooled 5–10-year Track 2 HR 5.42, 95% CI 2.92–10.09) "
         "and electron intraoperative irradiation +7.00 (ELIOT; 10-year HR 4.62), versus −0.90 to +0.89 after "
         "axillary omission and median +0.43 (−1.50 to +1.93; REML +0.76, −0.70 to +2.22; HR 1.04) after "
         "partial-breast or hypofractionated irradiation. Overall survival was neutral at longest follow-up "
@@ -515,10 +517,11 @@ def main():
 
     body_h("3.1 Track-Stratified 10-Year Durability and Published-CI Meta-Analyses", level=2)
     body_p(
-        "Eleven of the 23 randomized trials reported native 10-year LRR cumulative incidences, 3 reported native "
-        "8-year outcomes (NSABP B-32, NSABP B-21, RAPID), 1 reported 2×2 factorial annualized rates (BASO II: "
-        "1.9%/year surgery alone, 0.7% RT alone, 0.8% tamoxifen alone, 0.0% both), and 16 reported 5-year "
-        "outcomes (Figure 1; Table 1; Table S1). Local-control durability diverged sharply across pathways."
+        "Eleven of the 23 randomized trials reported native 10-year LRR/regional cumulative incidences (10 of "
+        "which—plus 6 additional trials, 16 total—also reported 5-year outcomes), 3 reported native 8-year "
+        "outcomes (NSABP B-32, NSABP B-21, RAPID), and 1 reported 2×2 factorial annualized rates (BASO II: "
+        "1.9%/year surgery alone, 0.7% RT alone, 0.8% tamoxifen alone, 0.0% both; Figure 1; Table 1; Table S1). "
+        "Local-control durability diverged sharply across pathways."
     )
     body_p(
         f"In Track 1 (axillary/regional nodal omission; 8 trials), 10-year ARDs stayed within ±1 percentage point "
@@ -626,15 +629,19 @@ def main():
         "patients (n = 121) yielded virtually identical results (10-year NBCM 25.6% vs BCSM 15.1%; 20-year NBCM "
         "61.7% vs BCSM 24.9%; 20-year RMTL 60.14 vs 29.59 months, 2.03×; Table S3)."
     )
+    b65, b75 = ba["65-69"], ba[">=75"]
     body_p(
-        "Across diagnosis-age bands in low-risk ER-positive, node-negative, ≤30 mm METABRIC tumors (n = 686; "
-        "Figure 3B; Table 2B), NBCM increased sharply with age (across-band Gray’s P = 1.5 × 10⁻²⁶; BCSM "
-        "P = 0.67). At 10 years, BCSM exceeded NBCM below age 65, point estimates first crossed at ages 65–69 "
-        "years (NBCM 17.4% [9.8–24.9%] vs BCSM 12.2% [5.7–18.7%]; RMTL 6.09 vs 4.98 months; overlapping CIs), "
-        "and CIs separated cleanly by age ≥75 years (39.5% [29.4–49.6%] vs 16.7% [9.1–24.3%]; 10-year NBCM to "
-        "Track 2 N-weighted +8.41 pp recurrence ratio, 4.69×). At 20 years, NBCM already exceeded BCSM from age "
-        "50–59 years (26.4% vs 19.9%) onward. In multivariable Fine–Gray regression (n = 1,799; Table S4), each "
-        "10-year age increment doubled NBCM hazard (sHR 2.04, 1.85–2.25) without affecting BCSM (sHR 0.98)."
+        f"Across diagnosis-age bands in low-risk ER-positive, node-negative, ≤30 mm METABRIC tumors (n = 686; "
+        f"Figure 3B; Table 2B), NBCM increased sharply with age (across-band Gray’s P = 1.5 × 10⁻²⁶; BCSM "
+        f"P = 0.67). At 10 years, BCSM exceeded NBCM below age 65, point estimates first crossed at ages 65–69 "
+        f"years (NBCM {b65['nbcm_10yr_pct']:.1f}% [{b65['nbcm_10yr_ci'][0]:.1f}–{b65['nbcm_10yr_ci'][1]:.1f}%] vs "
+        f"BCSM {b65['bcsm_10yr_pct']:.1f}% [{b65['bcsm_10yr_ci'][0]:.1f}–{b65['bcsm_10yr_ci'][1]:.1f}%]; RMTL "
+        f"{b65['rmtl10_nbcm_mo']:.2f} vs {b65['rmtl10_bcsm_mo']:.2f} months; overlapping CIs), and CIs separated "
+        f"cleanly by age ≥75 years ({b75['nbcm_10yr_pct']:.1f}% [{b75['nbcm_10yr_ci'][0]:.1f}–{b75['nbcm_10yr_ci'][1]:.1f}%] "
+        f"vs {b75['bcsm_10yr_pct']:.1f}% [{b75['bcsm_10yr_ci'][0]:.1f}–{b75['bcsm_10yr_ci'][1]:.1f}%]; 10-year NBCM "
+        f"to Track 2 N-weighted +8.41 pp recurrence ratio, 4.69×). At 20 years, NBCM already exceeded BCSM from "
+        f"age 50–59 years (26.4% vs 19.9%) onward. In multivariable Fine–Gray regression (n = 1,799; Table S4), "
+        f"each 10-year age increment doubled NBCM hazard (sHR 2.04, 1.85–2.25) without affecting BCSM (sHR 0.98)."
     )
 
     # ---- 4. DISCUSSION (~540 words) ----
@@ -662,12 +669,12 @@ def main():
         f"that endocrine toxicity also shapes patient preferences.{cm.cite(['EUROPA_2025'])}"
     )
     body_p(
-        f"Second, clinicians must avoid unvalidated ‘double de-escalation’. Nearly all BCS participants in SOUND "
-        f"and INSEMA received WBI (delivering incidental lower-axillary dose), whereas PRIME II required pN0 "
-        f"staging and CALGB 9343 enrolled clinically node-negative women without mandating axillary dissection. "
-        f"No randomized trial has tested omitting both SLNB and WBI concurrently; simultaneous omission remains "
-        f"outside level 1 evidence and should be restricted to clinical trials or severely frail patients."
-        f"{cm.cite(['ASCO_Axilla_2025'])}"
+        f"Second, clinicians must avoid unvalidated ‘double de-escalation’. Most BCS participants in SOUND "
+        f"(~81–84% WBI; ~10% PBI) and nearly all in INSEMA received postoperative WBI (delivering incidental "
+        f"lower-axillary dose), whereas PRIME II required pN0 staging and CALGB 9343 enrolled clinically "
+        f"node-negative women without mandating axillary dissection. No randomized trial has tested omitting both "
+        f"SLNB and WBI concurrently; simultaneous omission remains outside level 1 evidence and should be "
+        f"restricted to clinical trials or severely frail patients.{cm.cite(['ASCO_Axilla_2025'])}"
     )
     body_p(
         "Third, trialists must align non-inferiority geometry with ER-positive relapse kinetics. Because 7 of 8 "
@@ -809,17 +816,17 @@ def main():
 
     t1_headers = [
         "Clinical Question & Pathway (RCTs; Rand. / Anal. N)",
-        "Native 8/10-Yr Observed LRR ARD (pp)",
+        "Native 8/10-Yr Observed LRR / Regional ARD (pp)",
         "Published-CI ARD REML, pp (95% CI)",
-        "Published-CI LRR HR (Horizon; REML / HKSJ)",
+        "Published-CI LRR / Regional HR (Horizon; REML / HKSJ)",
         "Overall Survival at Longest Follow-Up (Published-CI HR or Rates)",
     ]
     t1_rows = [
         [
             f"Track 1: Omit ALND / SLNB / Post-NST RNI\n(8 RCTs; {t1['randomized_n_total']:,} / {t1['pub_itt_n_total']:,})",
-            "10-yr (k = 2): Z0011 −0.90, AMAROS +0.89 (N-wt +0.20)\n8-yr B-32: +0.29",
+            "10-yr (k = 2): Z0011 −0.90 (LRR), AMAROS +0.89 (AxRec; N-wt +0.20)\n8-yr B-32: +0.29 (regional)",
             "None published",
-            f"k = 2 (5–10 yr): {hr_fmt(t1['lrr_hr_published_reml'], False)}*\nDFS/iDFS/DDFS (k = 8): {hr_fmt(t1['dfs_hr_reml'])}",
+            f"k = 2 (5–10 yr; AxRec/LRR): {hr_fmt(t1['lrr_hr_published_reml'], False)}*\nDisease/event-free (k = 8‡): {hr_fmt(t1['dfs_hr_reml'])}",
             f"k = 5 (5–10 yr): {hr_fmt(t1['os_hr_reml'])}",
         ],
         [
@@ -857,7 +864,9 @@ def main():
             "whole-breast irradiation. Primary pools use published CIs exclusively (parallel Python–R parity < 2 × 10⁻⁹; "
             "trial-level values, 10-year-only horizon pools, and asymmetric-SE checks in Tables S1 and S5). *For k = 2 pools, "
             "HKSJ uses df = 1 (shown in Table S5). †Count/rate-derived HR sensitivities (Table S5): Track 2 OS k = 3 HR 1.02 "
-            "(0.85–1.21); Track 3A LRR k = 8 HR 1.11 (0.89–1.39); Track 3B LRR k = 2 HR 3.33 (1.63–6.79)."
+            "(0.85–1.21); Track 3A LRR k = 8 HR 1.11 (0.89–1.39); Track 3B LRR k = 2 HR 3.33 (1.63–6.79). ‡Track 1 disease/"
+            "event-free composite pools published DFS (Z0011, AMAROS, IBCSG 23-01, B-32), RFS (SENOMAC), DDFS (SOUND), iDFS "
+            "(INSEMA), and IBCRFI (B-51)."
         ),
         font_pt=7.7,
     )
@@ -900,9 +909,9 @@ def main():
         footnote=(
             "Abbreviations: AJ, Aalen–Johansen; AxRec, axillary recurrence; BCSM, breast cancer–specific mortality; IBTR, "
             "ipsilateral breast tumor recurrence; NBCM, non-breast-cancer mortality; NI, non-inferiority; NR, not reported; "
-            "RMTL, nonparametric restricted mean time lost. Panel A lists all 7 trials exhibiting primary-horizon failures, "
-            "split/stratum verdicts, ≥2× dual-margin divergence, or 10-year watches (plus durable comparator FAST-Forward) "
-            "from the 13 formal oncologic NI/equivalence RCTs (full ledger in Table S1). *10-yr NBCM / Track 2 ratio compares "
+            "RMTL, nonparametric restricted mean time lost. Panel A lists the 6 trials exhibiting primary-horizon failures, "
+            "split/stratum verdicts, ≥2× dual-margin divergence, or 10-year watches plus durable comparator FAST-Forward "
+            "(7 rows total) from the 13 formal oncologic NI/equivalence RCTs (full ledger in Table S1). *10-yr NBCM / Track 2 ratio compares "
             "observational 10-year NBCM descriptively to Track 2 N-weighted 10-year LRR ARD (+8.41 pp; not causal transport)."
         ),
         font_pt=7.4,
@@ -937,14 +946,16 @@ def main():
         v = float(val_str)
         return f"{v:.2f}%" if abs(v * 10 - round(v * 10)) > 1e-6 else f"{v:.1f}%"
 
-    s1_headers = ["Trial (ID; Track)", "Reg / Rand / Anal. N (Pop.)", "5-yr LRR (D vs C)", "8/10-yr LRR (D vs C)", "Pub. LRR HR (Horizon)", "Pub. OS HR (Horizon)"]
+    s1_headers = ["Trial (ID; Track)", "Reg / Rand / Anal. N (Pop.)", "5-yr LRR/Reg (D vs C)", "8/10-yr LRR/Reg (D vs C)", "Pub. LRR/Reg HR (Horizon)", "Pub. OS HR (Horizon)"]
     s1_rows = []
     for r in trials_df:
         l5 = f"{fmt_pct(r['lrr_5yr_deesc'])} vs {fmt_pct(r['lrr_5yr_ctrl'])}" if r["ard5_pp"] != "" else "—"
         if r["ard10_pp"] != "":
-            l10 = f"10y: {fmt_pct(r['lrr_10yr_deesc'])} vs {fmt_pct(r['lrr_10yr_ctrl'])}"
+            ep_tag = " (AxRec)" if r["trial_name"] == "AMAROS" else ""
+            l10 = f"10y: {fmt_pct(r['lrr_10yr_deesc'])} vs {fmt_pct(r['lrr_10yr_ctrl'])}{ep_tag}"
         elif r["ard8_pp"] != "":
-            l10 = f"8y: {fmt_pct(r['lrr_10yr_deesc'])} vs {fmt_pct(r['lrr_10yr_ctrl'])}"
+            ep_tag = " (Reg)" if r["trial_name"] == "NSABP B-32" else ""
+            l10 = f"8y: {fmt_pct(r['lrr_10yr_deesc'])} vs {fmt_pct(r['lrr_10yr_ctrl'])}{ep_tag}"
         elif r["trial_name"] == "BASO II":
             l10 = "2×2 ITT: 1.9/0.7/0.8/0.0%/yr"
         else:
@@ -963,8 +974,9 @@ def main():
             ohr = f"Rates only (cnt {float(r['os_hr']):.2f})*"
         else:
             ohr = "NR"
+        trk_lbl = "Track 3A" if "3A" in r.get("subgroup", "") else ("Track 3B" if "3B" in r.get("subgroup", "") else r["track"])
         s1_rows.append([
-            f"{r['trial_name']} ({r['trial_id']}; {r['track']})",
+            f"{r['trial_name']} ({r['trial_id']}; {trk_lbl})",
             f"{int(r['reg_n']):,} / {int(r['randomized_n']):,} / {int(r['pub_itt_n']):,} ({r['analysis_pop']})",
             l5, l10, lhr, ohr
         ])
@@ -1086,6 +1098,7 @@ def main():
         ("SCAN-B All RFi (n = 5,033)", "ALL_RFI"),
         ("SCAN-B SOUND-Aligned (n = 2,314)", "SOUND"),
         ("SCAN-B INSEMA Low-Risk (n = 1,869)", "INSEMA_lowrisk"),
+        ("SCAN-B Z0011/SENOMAC-Aligned (n = 1,254)", "Z0011_SENOMAC"),
         ("SCAN-B PRIME II ≥66 yr bin (n = 1,154)", "PRIME_II_strict66"),
     ]:
         sr = s_rmtl[key]
@@ -1133,7 +1146,8 @@ def main():
         if k in rr_sb:
             rr = rr_sb[k]
             s7_txt += f"\n5–10 vs 0–5y RR: {rr['rate_ratio_5_10_vs_0_5']:.2f} ({rr['rr_ci_lo']:.2f}–{rr['rr_ci_hi']:.2f})"
-            p_txt = f"RFi n={rr['at_risk_0_5']:,}→{rr['at_risk_5_10']:,}; P={rr['p_value']}"
+            p_str = "P<0.001" if float(rr["p_value"]) < 0.001 else f"P={rr['p_value']}"
+            p_txt = f"RFi n={rr['at_risk_0_5']:,}→{rr['at_risk_5_10']:,}; {p_str}"
         else:
             p_txt = "Surgery-agnostic alignment"
         s4_rows.append([lbl, f"{c['final_n']:,} / 6,660 ({c['final_pct']:.2f}%)", s7_txt, p_txt])
@@ -1186,9 +1200,11 @@ def main():
             "Parallel parity (<2e-9)",
         ])
     # Add 10-year-only, asymmetric-SE, count-derived LRR/OS, and k=2 HKSJ sensitivity rows
+    t1_all = t1["lrr_hr_all_stored_sensitivity"]
     s5_rows.append([
-        "T1 Axillary — LRR HR (k=2 HKSJ df=1; All stored k=7)", "2 / 7",
-        f"Pub k=2: 1.73 (0.87–3.42)", "—", "All k=7: 1.48 (1.01–2.17)",
+        "T1 Axillary — LRR/AxRec HR (k=2 HKSJ df=1; All stored k=7)", "2 / 7",
+        f"Pub k=2: 1.73 (0.87–3.42)", "—",
+        f"All k={t1_all['k']}: {t1_all['hr']:.2f} ({t1_all['reml_ci_lo']:.2f}–{t1_all['reml_ci_hi']:.2f})",
         f"k=2 HKSJ df=1: {t1['lrr_hr_published_reml']['hksj_ci_lo']:.2f}–{t1['lrr_hr_published_reml']['hksj_ci_hi']:.1f}; 10y AMAROS 1.71",
     ])
     s5_rows.append([
@@ -1239,13 +1255,13 @@ def main():
     s6_headers = ["Audit Component / Track", "Selection Flow / Cochrane RoB 2 Domain Profile", "Methodological Assessment & Safeguards"]
     s6_rows = [
         ["PRISMA 2020: Records Identified", "ClinicalTrials.gov API v2 (2,561 breast locoregional records, Dec 11, 2026) + UK ISRCTN (3 trials) + PubMed/MEDLINE landmark RT-omission trials (4 pre-registry RCTs).", "Registry-anchored census supplemented by PubMed search through Dec 2026."],
-        ["PRISMA 2020: Screened & Excluded", "Excluded 2,542 non-phase-3, systemic-only, nodal-intensification (EORTC 22922, MA.20), ongoing/unpublished, or non-de-escalation records; excluded single-arm cohorts (LUMINA n=500, IDEA) and interim-HRQOL-only EUROPA (NCT04134598).", "LUMINA quarantined as external real-world comparator; EUROPA noted explicitly pending 5-year IBTR."],
+        ["PRISMA 2020: Screened & Excluded", "2,568 total records screened (2,561 CT.gov + 3 ISRCTN + 4 PubMed); excluded 2,545 non-phase-3, systemic-only, nodal-intensification (EORTC 22922, MA.20), ongoing/unpublished, non-de-escalation, single-arm (LUMINA n=500, IDEA), or interim-HRQOL-only (EUROPA NCT04134598) records.", "LUMINA quarantined as external real-world comparator; EUROPA noted explicitly pending 5-year IBTR."],
         ["PRISMA 2020: Included in Synthesis", "23 phase 3 RCTs (49,674 randomized; 39,869 primary pairwise analyzed) across 4 clinical tracks (Track 1: 8; Track 2: 5; Track 3A: 8; Track 3B: 2).", "Zero non-randomized cohorts in pooled RCT estimates."],
         ["RoB 2 — Track 1 (8 Axillary/RNI RCTs)", "D1 Randomization: Low (8/8). D2 Deviations (open-label surgical/RT): Some concerns (per-protocol primary in SENOMAC/INSEMA; early closure in Z0011). D3 Missing outcome: Low. D4 Outcome measurement: Low (objective survival/biopsy-proven LRR). D5 Selection: Low.", "Overall: Low-to-Some concerns (inherent unblinded surgery/RT; objective endpoints mitigate detection bias)."],
         ["RoB 2 — Track 2 (5 WBI Omission RCTs)", "D1 Randomization: Low (5/5). D2 Open-label RT omission: Some concerns. D3 Missing data: Low (PRIME II control shift 1.3%→0.9% audited separately). D4 Objective LRR/OS: Low. D5 Selection: Low.", "Overall: Low-to-Some concerns; PRIME II non-monotonicity isolated in Table S2."],
         ["RoB 2 — Track 3A (8 PBI / Hypo RCTs)", "D1 Randomization: Low (8/8). D2 Open-label RT: Some concerns (as-treated in GEC-ESTRO). D3 Missing data: Low. D4 Objective IBTR/OS: Low. D5 Selection: Low.", "Overall: Low-to-Some concerns; 10-year durability watches flagged transparently."],
         ["RoB 2 — Track 3B (2 IORT RCTs)", "D1 Randomization: Low (2/2). D2 Open-label IORT + stratum timing in TARGIT-A: Some concerns. D3–D5: Low (ELIOT long-term follow-up 12.4 yr).", "TARGIT-A prepathology vs delayed/overall strata reported explicitly."],
-        ["Small-Study / Publication Bias", "Each clinical track contains k ≤ 8 trials (published-CI pools k = 1 to 8). Per Cochrane Handbook §13.3.5.4, Egger/funnel asymmetry tests have inadequate power when k < 10 and were not executed.", "Mitigated via registry-first census (CT.gov + ISRCTN) capturing negative/failed NI trials (NSABP B-39, AMAROS, ELIOT)."],
+        ["Small-Study / Publication Bias", "Each clinical track contains k ≤ 8 trials (published-CI pools k = 1 to 8). Per Cochrane Handbook §13.3.5.4, Egger/funnel asymmetry tests have inadequate power when k < 10 and were not executed.", "Mitigated via registry-first census (CT.gov + ISRCTN) capturing null, underpowered, or failed NI results (NSABP B-39, AMAROS, ELIOT)."],
     ]
     add_booktabs_table(
         sdoc,

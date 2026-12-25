@@ -174,8 +174,8 @@ def build_figure_1(m13: dict, trials_df: pd.DataFrame):
 
     tm = m13["track_meta_analyses"]
     forest_rows = [
-        ("T1 Axillary — LRR (k = 2; 5–10 yr)†", tm["Track 1: Axillary/Post-NST Omission"]["lrr_hr_published_reml"], C_T1, "o"),
-        ("T1 Axillary — DFS/iDFS (k = 8; 5–10 yr)", tm["Track 1: Axillary/Post-NST Omission"]["dfs_hr_reml"], C_T1, "D"),
+        ("T1 Axillary — LRR/AxRec (k = 2; 5–10 yr)†", tm["Track 1: Axillary/Post-NST Omission"]["lrr_hr_published_reml"], C_T1, "o"),
+        ("T1 Axillary — Disease/Event-Free (k = 8; 5–10 yr)", tm["Track 1: Axillary/Post-NST Omission"]["dfs_hr_reml"], C_T1, "D"),
         ("T1 Axillary — OS (k = 5; 5–10 yr)", tm["Track 1: Axillary/Post-NST Omission"]["os_hr_reml"], C_T1, "s"),
         ("T2 WBI Omit — LRR (k = 4; 5–10 yr)", tm["Track 2: Randomized RT Omission"]["lrr_hr_published_reml"], C_T2, "o"),
         ("T2 WBI Omit — OS (published rates only)", None, C_T2, None),
@@ -325,7 +325,8 @@ def build_figure_2(m13: dict, ni_df: pd.DataFrame):
 
     for yv, (lbl, marg, a5, lo5, hi5, a10, lo10, hi10, col, is_10y_fail, note) in zip(ys2, tier_rows):
         ax2.plot([marg, marg], [yv - 0.30, yv + 0.30], color="#111111", lw=1.5, zorder=2)
-        ax2.text(marg, yv + 0.32, f"+{marg:g}", ha="center", va="bottom", fontsize=6.5, color="#333333")
+        m_lbl = "+7.0†" if lbl.startswith("ELIOT") else f"+{marg:g}"
+        ax2.text(marg, yv + 0.32, m_lbl, ha="center", va="bottom", fontsize=6.5, color="#333333")
 
         if lo5 is not None and hi5 is not None:
             ax2.errorbar([a5], [yv + 0.12], xerr=[[a5 - lo5], [hi5 - a5]], fmt="o", ms=4.8,
@@ -360,9 +361,9 @@ def build_figure_2(m13: dict, ni_df: pd.DataFrame):
 
     fig.text(
         0.02, 0.012,
-        "*RAPID (planned 5-yr 1.5% vs observed 8-yr 2.8%) excluded from Panel A to avoid exponential back-projection. HR-only primary failure: NSABP B-39\n"
-        "(10-yr HR 1.22, 90% CI 0.94–1.58 > 1.50; ARD +0.70 pp). ELIOT 5-yr IBTR met ≤7.5% ceiling (4.2% vs 0.5%; 2013 HR 9.3) before failing at 10 yr (8.1%, HR 4.62).",
-        fontsize=6.6, color="#444444", linespacing=1.3
+        "*RAPID (5-yr plan 1.5% vs 8-yr obs 2.8%) excluded from Panel A. HR-only primary failure: NSABP B-39 (10-yr HR 1.22, 90% CI 0.94–1.58 > 1.50).\n"
+        "†ELIOT prespecified a ≤7.5% 5-yr IORT arm-rate ceiling (≈+7.0 pp above observed 0.5% control); met at 5 yr (4.2%/4.4%; 2013 HR 9.3), failed at 10 yr (8.1%, HR 4.62).",
+        fontsize=6.5, color="#444444", linespacing=1.3
     )
     fig.subplots_adjust(left=0.27, right=0.98, top=0.93, bottom=0.10)
     fig.savefig(FIG_DIR / "Figure_2.pdf", format="pdf", dpi=300)
@@ -447,7 +448,7 @@ def build_figure_3(m4: dict, vr: dict):
 
     ax2.axvline(3.0, color="#666666", lw=0.8, ls=":", zorder=1)
     ax2.annotate(
-        "10-yr point-estimate crossing (65–69 yr):\nNBCM 17.4% (9.8–24.9) vs BCSM 12.2% (5.7–18.7)\n(CIs overlap; clear separation by ≥75 yr)\nDescriptive Track 2 10-yr LRR cost: +8.0–8.6 pp",
+        f"10-yr point-estimate crossing (65–69 yr):\nNBCM {ba['65-69']['nbcm_10yr_pct']:.1f}% ({ba['65-69']['nbcm_10yr_ci'][0]:.1f}–{ba['65-69']['nbcm_10yr_ci'][1]:.1f}) vs BCSM {ba['65-69']['bcsm_10yr_pct']:.1f}% ({ba['65-69']['bcsm_10yr_ci'][0]:.1f}–{ba['65-69']['bcsm_10yr_ci'][1]:.1f})\n(CIs overlap; clear separation by ≥75 yr)\nDescriptive Track 2 10-yr LRR cost: +8.0–8.6 pp",
         xy=(3.0, 17.36), xytext=(1.70, 68.5),
         arrowprops=dict(arrowstyle="->", color="#333333", lw=0.85, connectionstyle="arc3,rad=0.14"),
         fontsize=6.5, bbox=dict(boxstyle="round,pad=0.30", fc="#FFFFFF", ec="#888888", lw=0.6)

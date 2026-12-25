@@ -9,10 +9,10 @@
     "pass_le5": true
   },
   "word_counts": {
-    "abstract_words": 241,
+    "abstract_words": 244,
     "abstract_pass_lt250": true,
-    "main_text_words": 2868,
-    "main_text_words_with_headings": 2931,
+    "main_text_words": 2882,
+    "main_text_words_with_headings": 2945,
     "main_text_pass_le3000": true,
     "ai_disclosure_ms_words": 51,
     "ai_disclosure_cl_words": 25,
