@@ -1430,7 +1430,7 @@ def main():
     forbidden_all_docs = {
         "eff_frac_code_artifact": r"eff_frac|0\.85.*0\.70|0\.70.*0\.65",
         "legacy_cif_inverted_rmst_value": r"−5\.15|-5\.15|single_exponential_from_10yr_cuminc",
-        "placeholder_target_journal": r"\[Target Journal\]|待核定",
+        "placeholder_target_journal": r"\[Target Journal\]|TBD",
         "unused_gpt_in_ai_disclosure": r"GPT-6\.3|GPT-6\.2",
         "legacy_import_low_rounded_ard": r"IMPORT LOW.{0,25}(?:−0\.60|\+0\.20|\+0\.80)",
     }
